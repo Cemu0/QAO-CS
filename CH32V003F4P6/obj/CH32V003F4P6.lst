@@ -1,0 +1,2888 @@
+
+CH32V003F4P6.elf:     file format elf32-littleriscv
+CH32V003F4P6.elf
+architecture: riscv:rv32, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00000000
+
+Program Header:
+    LOAD off    0x00001000 vaddr 0x00000000 paddr 0x00000000 align 2**12
+         filesz 0x00001a34 memsz 0x00001a34 flags r-x
+    LOAD off    0x00003000 vaddr 0x20000000 paddr 0x00001a34 align 2**12
+         filesz 0x00000040 memsz 0x00000054 flags rw-
+    LOAD off    0x00003700 vaddr 0x20000700 paddr 0x20000700 align 2**12
+         filesz 0x00000000 memsz 0x00000100 flags rw-
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .init         000000a0  00000000  00000000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .highcodelalign 00000000  000000a0  000000a0  00003040  2**0
+                  CONTENTS
+  2 .highcode     00000000  20000000  20000000  00003040  2**0
+                  CONTENTS
+  3 .text         00001994  000000a0  000000a0  000010a0  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  4 .fini         00000000  00001a34  00001a34  00003040  2**0
+                  CONTENTS, ALLOC, LOAD, CODE
+  5 .dalign       00000000  20000000  20000000  00003040  2**0
+                  CONTENTS
+  6 .dlalign      00000000  00001a34  00001a34  00003040  2**0
+                  CONTENTS
+  7 .data         00000040  20000000  00001a34  00003000  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+  8 .bss          00000014  20000040  00001a74  00003040  2**2
+                  ALLOC
+  9 .stack        00000100  20000700  20000700  00003700  2**0
+                  ALLOC
+ 10 .debug_info   0000d12a  00000000  00000000  00003040  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_abbrev 000022d6  00000000  00000000  0001016a  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_aranges 00000848  00000000  00000000  00012440  2**3
+                  CONTENTS, READONLY, DEBUGGING
+ 13 .debug_ranges 00000818  00000000  00000000  00012c88  2**3
+                  CONTENTS, READONLY, DEBUGGING
+ 14 .debug_line   0000acb8  00000000  00000000  000134a0  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 15 .debug_str    0000285d  00000000  00000000  0001e158  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 16 .comment      00000065  00000000  00000000  000209b5  2**0
+                  CONTENTS, READONLY
+ 17 .debug_frame  0000118c  00000000  00000000  00020a1c  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 18 .debug_loc    00003b9c  00000000  00000000  00021ba8  2**0
+                  CONTENTS, READONLY, DEBUGGING
+SYMBOL TABLE:
+00000000 l    d  .init	00000000 .init
+000000a0 l    d  .highcodelalign	00000000 .highcodelalign
+20000000 l    d  .highcode	00000000 .highcode
+000000a0 l    d  .text	00000000 .text
+00001a34 l    d  .fini	00000000 .fini
+20000000 l    d  .dalign	00000000 .dalign
+00001a34 l    d  .dlalign	00000000 .dlalign
+20000000 l    d  .data	00000000 .data
+20000040 l    d  .bss	00000000 .bss
+20000700 l    d  .stack	00000000 .stack
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_ranges	00000000 .debug_ranges
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    df *ABS*	00000000 ch32v00x_it.c
+00000000 l    df *ABS*	00000000 main.c
+00000204 l     F .text	00000080 TIM1_SetDutyAll
+00000000 l    df *ABS*	00000000 system_ch32v00x.c
+00000000 l    df *ABS*	00000000 ch32v00x_adc.c
+00000000 l    df *ABS*	00000000 ch32v00x_dbgmcu.c
+00000000 l    df *ABS*	00000000 ch32v00x_gpio.c
+00000000 l    df *ABS*	00000000 ch32v00x_misc.c
+00000000 l    df *ABS*	00000000 ch32v00x_rcc.c
+20000018 l     O .data	00000014 ADCPrescTable
+2000002c l     O .data	00000010 APBAHBPrescTable
+00000000 l    df *ABS*	00000000 ch32v00x_tim.c
+00000000 l    df *ABS*	00000000 ch32v00x_usart.c
+00000000 l    df *ABS*	00000000 debug.c
+20000050 l     O .bss	00000002 p_ms
+20000052 l     O .bss	00000001 p_us
+00000000 l    df *ABS*	00000000 wchprintf.c
+00001678  w    F .text	00000004 printDouble
+20000040 g     O .bss	00000002 base
+00001198 g     F .text	00000018 TIM_SelectCOM
+000004c2 g     F .text	00000070 GPIO_INIT
+0000167c  w    F .text	00000352 print
+00000668 g     F .text	00000014 ledBlue
+000019ce  w    F .text	00000022 printf
+20000840 g       .data	00000000 __global_pointer$
+000011b0 g     F .text	00000018 TIM_CCPreloadControl
+000009c8  w      .text	00000000 TIM1_CC_IRQHandler
+000001f4 g     F .text	00000010 HardFault_Handler
+00001566  w    F .text	0000010e printInt
+000011c8 g     F .text	0000000e TIM_OC1PreloadConfig
+000009c8  w      .text	00000000 SysTick_Handler
+00000b10 g     F .text	0000000a ADC_StartCalibration
+00000d6a g     F .text	00000062 NVIC_Init
+000009c8  w      .text	00000000 PVD_IRQHandler
+000001f2 g     F .text	00000002 NMI_Handler
+20000042 g     O .bss	00000002 blue
+00000c06 g     F .text	0000000a DBGMCU_GetCHIPID
+0000131e g     F .text	0000000a USART_GetFlagStatus
+20000040 g       .bss	00000000 _sbss
+00000100 g       *ABS*	00000000 __stack_size
+00000bfc g     F .text	0000000a ADC_GetFlagStatus
+00001396 g     F .text	00000056 USART_Printf_Init
+000000aa g     F .text	0000000a .hidden __riscv_restore_2
+00000640 g     F .text	00000014 ledGreen
+00001156 g     F .text	00000016 TIM_CtrlPWMOutputs
+00000aee g     F .text	00000010 ADC_Cmd
+00000ca0 g     F .text	000000c4 GPIO_PinRemapConfig
+00001674  w    F .text	00000004 printLongLongInt
+0000113e g     F .text	00000018 TIM_Cmd
+000011fa g     F .text	00000016 TIM_OC4PreloadConfig
+20000014 g     O .data	00000004 SystemCoreClock
+000000d4 g     F .text	0000002c .hidden __udivsi3
+000000a0 g       .init	00000000 _einit
+00001228 g     F .text	0000000c TIM_ClearITPendingBit
+00000e94 g     F .text	0000001e RCC_APB2PeriphClockCmd
+00000c10 g     F .text	0000007c GPIO_Init
+00000dde g     F .text	00000014 RCC_ADCCLKConfig
+2000004c g     O .bss	00000004 NVIC_Priority_Group
+000009c8  w      .text	00000000 SPI1_IRQHandler
+00000afe g     F .text	0000000a ADC_ResetCalibration
+00001300 g     F .text	00000016 USART_Cmd
+000000a0 g     F .text	0000000a .hidden __riscv_save_1
+000000aa g     F .text	0000000a .hidden __riscv_restore_0
+000009c8  w      .text	00000000 AWU_IRQHandler
+0000103c g     F .text	00000094 TIM_OC3Init
+000009c8  w      .text	00000000 EXTI7_0_IRQHandler
+00000eb2 g     F .text	0000001e RCC_APB1PeriphClockCmd
+20000700 g       .stack	00000000 _heap_end
+0000135c g     F .text	0000003a Delay_Us
+000009c8  w      .text	00000000 DMA1_Channel4_IRQHandler
+00000b3a g     F .text	000000ba ADC_RegularChannelConfig
+000009c8  w      .text	00000000 ADC1_IRQHandler
+00000bf4 g     F .text	00000008 ADC_GetConversionValue
+20000044 g     O .bss	00000002 green
+00000b1a g     F .text	00000008 ADC_GetCalibrationStatus
+20000054 g       .bss	00000000 _ebss
+000009c8  w      .text	00000000 DMA1_Channel7_IRQHandler
+00000f3c g     F .text	0000006a TIM_OC1Init
+00000b22 g     F .text	00000018 ADC_SoftwareStartConvCmd
+000011ec g     F .text	0000000e TIM_OC3PreloadConfig
+00000b08 g     F .text	00000008 ADC_GetResetCalibrationStatus
+20000046 g     O .bss	00000002 red
+00001328 g     F .text	00000034 Delay_Init
+0000117e g     F .text	0000001a TIM_ARRPreloadConfig
+00000c96 g     F .text	0000000a GPIO_WriteBit
+00000100 g     F .text	00000008 .hidden __umodsi3
+000009c8  w      .text	00000000 I2C1_EV_IRQHandler
+20000000 g     O .data	00000001 mode
+00001210 g     F .text	00000018 TIM_GetITStatus
+00000df2 g     F .text	000000a2 RCC_GetClocksFreq
+000009c8  w      .text	00000000 DMA1_Channel6_IRQHandler
+00001234 g     F .text	000000cc USART_Init
+000009c8  w      .text	00000000 RCC_IRQHandler
+000009c8  w      .text	00000000 TIM1_TRG_COM_IRQHandler
+00000416 g     F .text	0000002c analogReadAverage
+000009c8  w      .text	00000000 DMA1_Channel1_IRQHandler
+00000000 g       .init	00000000 _start
+20000004 g     O .data	00000010 AHBPrescTable
+000011d6 g     F .text	00000016 TIM_OC2PreloadConfig
+00001480  w    F .text	000000e6 prints
+0000116c g     F .text	00000012 TIM_ITConfig
+00000fa6 g     F .text	00000096 TIM_OC2Init
+20000000 g       .highcode	00000000 _highcode_vma_start
+000000b4 g     F .text	00000014 .hidden __mulsi3
+20000048 g     O .bss	00000004 tick_count
+20000000 g       .dalign	00000000 _data_vma
+00000442 g     F .text	00000080 USARTx_CFG
+000010d0 g     F .text	0000006e TIM_OC4Init
+0000014a g     F .text	000000a8 memset
+00000dcc g     F .text	00000012 RCC_AdjustHSICalibrationValue
+0000067c g     F .text	000001fe main
+000009c8  w      .text	00000000 DMA1_Channel5_IRQHandler
+000000cc g     F .text	00000058 .hidden __divsi3
+000000a0 g       .highcodelalign	00000000 _highcode_lma
+0000087a g     F .text	000000e2 SystemInit
+00001438  w    F .text	00000048 printchar
+00000000 g       .init	00000000 _sinit
+00000654 g     F .text	00000014 ledRed
+000009c8  w      .text	00000000 DMA1_Channel3_IRQHandler
+00000336 g     F .text	000000a8 ADC_Function_Init
+000009c8  w      .text	00000000 TIM1_UP_IRQHandler
+000009c8  w      .text	00000000 WWDG_IRQHandler
+00000284 g     F .text	00000024 TIM2_IRQHandler
+20000800 g       .stack	00000000 _eusrstack
+000000a0 g     F .text	0000000a .hidden __riscv_save_2
+000009c8  w      .text	00000000 SW_Handler
+00000a7a g     F .text	00000026 ADC_DeInit
+000009c8  w      .text	00000000 TIM1_BRK_IRQHandler
+00000aa0 g     F .text	0000004e ADC_Init
+00001316 g     F .text	00000008 USART_SendData
+00000532 g     F .text	0000010e TIM1_PWM_RGB_Init
+000013ec g     F .text	0000004c _write
+20000040 g       .data	00000000 _edata
+20000054 g       .bss	00000000 _end
+20000000 g       .highcode	00000000 _highcode_vma_end
+00000eee g     F .text	0000004e TIM_TimeBaseInit
+00001a34 g       .dlalign	00000000 _data_lma
+0000095c g     F .text	0000006c SystemCoreClockUpdate
+00000124 g     F .text	00000024 .hidden __modsi3
+000009c8  w      .text	00000000 DMA1_Channel2_IRQHandler
+000009ca  w      .text	00000000 handle_reset
+000003de g     F .text	00000038 analogRead
+000009c8  w      .text	00000000 FLASH_IRQHandler
+000000a0 g     F .text	0000000a .hidden __riscv_save_0
+000002a8 g     F .text	0000008e TIM2_Init
+000009c8  w      .text	00000000 USART1_IRQHandler
+00000ed0 g     F .text	0000001e RCC_APB2PeriphResetCmd
+000009c8  w      .text	00000000 I2C1_ER_IRQHandler
+00000d64 g     F .text	00000006 NVIC_PriorityGroupConfig
+000000aa g     F .text	0000000a .hidden __riscv_restore_1
+00000c8c g     F .text	0000000a GPIO_ReadInputDataBit
+
+
+
+Disassembly of section .init:
+
+00000000 <_sinit>:
+   0:	1cb0006f          	j	9ca <handle_reset>
+   4:	0000                	unimp
+   6:	0000                	unimp
+   8:	01f2                	slli	gp,gp,0x1c
+   a:	0000                	unimp
+   c:	01f4                	addi	a3,sp,204
+	...
+  2e:	0000                	unimp
+  30:	09c8                	addi	a0,sp,212
+  32:	0000                	unimp
+  34:	0000                	unimp
+  36:	0000                	unimp
+  38:	09c8                	addi	a0,sp,212
+  3a:	0000                	unimp
+  3c:	0000                	unimp
+  3e:	0000                	unimp
+  40:	09c8                	addi	a0,sp,212
+  42:	0000                	unimp
+  44:	09c8                	addi	a0,sp,212
+  46:	0000                	unimp
+  48:	09c8                	addi	a0,sp,212
+  4a:	0000                	unimp
+  4c:	09c8                	addi	a0,sp,212
+  4e:	0000                	unimp
+  50:	09c8                	addi	a0,sp,212
+  52:	0000                	unimp
+  54:	09c8                	addi	a0,sp,212
+  56:	0000                	unimp
+  58:	09c8                	addi	a0,sp,212
+  5a:	0000                	unimp
+  5c:	09c8                	addi	a0,sp,212
+  5e:	0000                	unimp
+  60:	09c8                	addi	a0,sp,212
+  62:	0000                	unimp
+  64:	09c8                	addi	a0,sp,212
+  66:	0000                	unimp
+  68:	09c8                	addi	a0,sp,212
+  6a:	0000                	unimp
+  6c:	09c8                	addi	a0,sp,212
+  6e:	0000                	unimp
+  70:	09c8                	addi	a0,sp,212
+  72:	0000                	unimp
+  74:	09c8                	addi	a0,sp,212
+  76:	0000                	unimp
+  78:	09c8                	addi	a0,sp,212
+  7a:	0000                	unimp
+  7c:	09c8                	addi	a0,sp,212
+  7e:	0000                	unimp
+  80:	09c8                	addi	a0,sp,212
+  82:	0000                	unimp
+  84:	09c8                	addi	a0,sp,212
+  86:	0000                	unimp
+  88:	09c8                	addi	a0,sp,212
+  8a:	0000                	unimp
+  8c:	09c8                	addi	a0,sp,212
+  8e:	0000                	unimp
+  90:	09c8                	addi	a0,sp,212
+  92:	0000                	unimp
+  94:	09c8                	addi	a0,sp,212
+  96:	0000                	unimp
+  98:	0284                	addi	s1,sp,320
+  9a:	0000                	unimp
+  9c:	0000                	unimp
+	...
+
+Disassembly of section .text:
+
+000000a0 <__riscv_save_0>:
+      a0:	1151                	addi	sp,sp,-12
+      a2:	c026                	sw	s1,0(sp)
+      a4:	c222                	sw	s0,4(sp)
+      a6:	c406                	sw	ra,8(sp)
+      a8:	8282                	jr	t0
+
+000000aa <__riscv_restore_0>:
+      aa:	4482                	lw	s1,0(sp)
+      ac:	4412                	lw	s0,4(sp)
+      ae:	40a2                	lw	ra,8(sp)
+      b0:	0131                	addi	sp,sp,12
+      b2:	8082                	ret
+
+000000b4 <__mulsi3>:
+      b4:	862a                	mv	a2,a0
+      b6:	4501                	li	a0,0
+      b8:	0015f693          	andi	a3,a1,1
+      bc:	c291                	beqz	a3,c0 <__mulsi3+0xc>
+      be:	9532                	add	a0,a0,a2
+      c0:	8185                	srli	a1,a1,0x1
+      c2:	0606                	slli	a2,a2,0x1
+      c4:	f9f5                	bnez	a1,b8 <__mulsi3+0x4>
+      c6:	8082                	ret
+      c8:	0000                	unimp
+	...
+
+000000cc <__divsi3>:
+      cc:	02054e63          	bltz	a0,108 <__umodsi3+0x8>
+      d0:	0405c363          	bltz	a1,116 <__umodsi3+0x16>
+
+000000d4 <__udivsi3>:
+      d4:	862e                	mv	a2,a1
+      d6:	85aa                	mv	a1,a0
+      d8:	557d                	li	a0,-1
+      da:	c215                	beqz	a2,fe <__udivsi3+0x2a>
+      dc:	4685                	li	a3,1
+      de:	00b67863          	bgeu	a2,a1,ee <__udivsi3+0x1a>
+      e2:	00c05663          	blez	a2,ee <__udivsi3+0x1a>
+      e6:	0606                	slli	a2,a2,0x1
+      e8:	0686                	slli	a3,a3,0x1
+      ea:	feb66ce3          	bltu	a2,a1,e2 <__udivsi3+0xe>
+      ee:	4501                	li	a0,0
+      f0:	00c5e463          	bltu	a1,a2,f8 <__udivsi3+0x24>
+      f4:	8d91                	sub	a1,a1,a2
+      f6:	8d55                	or	a0,a0,a3
+      f8:	8285                	srli	a3,a3,0x1
+      fa:	8205                	srli	a2,a2,0x1
+      fc:	faf5                	bnez	a3,f0 <__udivsi3+0x1c>
+      fe:	8082                	ret
+
+00000100 <__umodsi3>:
+     100:	8286                	mv	t0,ra
+     102:	3fc9                	jal	d4 <__udivsi3>
+     104:	852e                	mv	a0,a1
+     106:	8282                	jr	t0
+     108:	40a00533          	neg	a0,a0
+     10c:	0005d763          	bgez	a1,11a <__umodsi3+0x1a>
+     110:	40b005b3          	neg	a1,a1
+     114:	b7c1                	j	d4 <__udivsi3>
+     116:	40b005b3          	neg	a1,a1
+     11a:	8286                	mv	t0,ra
+     11c:	3f65                	jal	d4 <__udivsi3>
+     11e:	40a00533          	neg	a0,a0
+     122:	8282                	jr	t0
+
+00000124 <__modsi3>:
+     124:	8286                	mv	t0,ra
+     126:	0005c763          	bltz	a1,134 <__modsi3+0x10>
+     12a:	00054963          	bltz	a0,13c <__modsi3+0x18>
+     12e:	375d                	jal	d4 <__udivsi3>
+     130:	852e                	mv	a0,a1
+     132:	8282                	jr	t0
+     134:	40b005b3          	neg	a1,a1
+     138:	fe055be3          	bgez	a0,12e <__modsi3+0xa>
+     13c:	40a00533          	neg	a0,a0
+     140:	3f51                	jal	d4 <__udivsi3>
+     142:	40b00533          	neg	a0,a1
+     146:	8282                	jr	t0
+	...
+
+0000014a <memset>:
+     14a:	433d                	li	t1,15
+     14c:	872a                	mv	a4,a0
+     14e:	02c37363          	bgeu	t1,a2,174 <memset+0x2a>
+     152:	00f77793          	andi	a5,a4,15
+     156:	efbd                	bnez	a5,1d4 <memset+0x8a>
+     158:	e5ad                	bnez	a1,1c2 <memset+0x78>
+     15a:	ff067693          	andi	a3,a2,-16
+     15e:	8a3d                	andi	a2,a2,15
+     160:	96ba                	add	a3,a3,a4
+     162:	c30c                	sw	a1,0(a4)
+     164:	c34c                	sw	a1,4(a4)
+     166:	c70c                	sw	a1,8(a4)
+     168:	c74c                	sw	a1,12(a4)
+     16a:	0741                	addi	a4,a4,16
+     16c:	fed76be3          	bltu	a4,a3,162 <memset+0x18>
+     170:	e211                	bnez	a2,174 <memset+0x2a>
+     172:	8082                	ret
+     174:	40c306b3          	sub	a3,t1,a2
+     178:	068a                	slli	a3,a3,0x2
+     17a:	00000297          	auipc	t0,0x0
+     17e:	9696                	add	a3,a3,t0
+     180:	00a68067          	jr	10(a3)
+     184:	00b70723          	sb	a1,14(a4)
+     188:	00b706a3          	sb	a1,13(a4)
+     18c:	00b70623          	sb	a1,12(a4)
+     190:	00b705a3          	sb	a1,11(a4)
+     194:	00b70523          	sb	a1,10(a4)
+     198:	00b704a3          	sb	a1,9(a4)
+     19c:	00b70423          	sb	a1,8(a4)
+     1a0:	00b703a3          	sb	a1,7(a4)
+     1a4:	00b70323          	sb	a1,6(a4)
+     1a8:	00b702a3          	sb	a1,5(a4)
+     1ac:	00b70223          	sb	a1,4(a4)
+     1b0:	00b701a3          	sb	a1,3(a4)
+     1b4:	00b70123          	sb	a1,2(a4)
+     1b8:	00b700a3          	sb	a1,1(a4)
+     1bc:	00b70023          	sb	a1,0(a4)
+     1c0:	8082                	ret
+     1c2:	0ff5f593          	andi	a1,a1,255
+     1c6:	00859693          	slli	a3,a1,0x8
+     1ca:	8dd5                	or	a1,a1,a3
+     1cc:	01059693          	slli	a3,a1,0x10
+     1d0:	8dd5                	or	a1,a1,a3
+     1d2:	b761                	j	15a <memset+0x10>
+     1d4:	00279693          	slli	a3,a5,0x2
+     1d8:	00000297          	auipc	t0,0x0
+     1dc:	9696                	add	a3,a3,t0
+     1de:	8286                	mv	t0,ra
+     1e0:	fa8680e7          	jalr	-88(a3)
+     1e4:	8096                	mv	ra,t0
+     1e6:	17c1                	addi	a5,a5,-16
+     1e8:	8f1d                	sub	a4,a4,a5
+     1ea:	963e                	add	a2,a2,a5
+     1ec:	f8c374e3          	bgeu	t1,a2,174 <memset+0x2a>
+     1f0:	b7a5                	j	158 <memset+0xe>
+
+000001f2 <NMI_Handler>:
+     1f2:	a001                	j	1f2 <NMI_Handler>
+
+000001f4 <HardFault_Handler>:
+     1f4:	beef07b7          	lui	a5,0xbeef0
+     1f8:	e000e737          	lui	a4,0xe000e
+     1fc:	08078793          	addi	a5,a5,128 # beef0080 <__global_pointer$+0x9eeef840>
+     200:	c73c                	sw	a5,72(a4)
+     202:	a001                	j	202 <HardFault_Handler+0xe>
+
+00000204 <TIM1_SetDutyAll>:
+     204:	e9dff2ef          	jal	t0,a0 <__riscv_save_0>
+     208:	400134b7          	lui	s1,0x40013
+     20c:	c2c4d403          	lhu	s0,-980(s1) # 40012c2c <__global_pointer$+0x200123ec>
+     210:	1151                	addi	sp,sp,-12
+     212:	06400713          	li	a4,100
+     216:	0405                	addi	s0,s0,1
+     218:	0442                	slli	s0,s0,0x10
+     21a:	8041                	srli	s0,s0,0x10
+     21c:	c42e                	sw	a1,8(sp)
+     21e:	40a70533          	sub	a0,a4,a0
+     222:	85a2                	mv	a1,s0
+     224:	c036                	sw	a3,0(sp)
+     226:	c232                	sw	a2,4(sp)
+     228:	3571                	jal	b4 <__mulsi3>
+     22a:	06400593          	li	a1,100
+     22e:	355d                	jal	d4 <__udivsi3>
+     230:	47a2                	lw	a5,8(sp)
+     232:	06400713          	li	a4,100
+     236:	c2a4ac23          	sw	a0,-968(s1)
+     23a:	85a2                	mv	a1,s0
+     23c:	40f70533          	sub	a0,a4,a5
+     240:	3d95                	jal	b4 <__mulsi3>
+     242:	06400593          	li	a1,100
+     246:	3579                	jal	d4 <__udivsi3>
+     248:	4612                	lw	a2,4(sp)
+     24a:	06400713          	li	a4,100
+     24e:	c2a4aa23          	sw	a0,-972(s1)
+     252:	85a2                	mv	a1,s0
+     254:	40c70533          	sub	a0,a4,a2
+     258:	3db1                	jal	b4 <__mulsi3>
+     25a:	06400593          	li	a1,100
+     25e:	3d9d                	jal	d4 <__udivsi3>
+     260:	4682                	lw	a3,0(sp)
+     262:	06400713          	li	a4,100
+     266:	c2a4ae23          	sw	a0,-964(s1)
+     26a:	85a2                	mv	a1,s0
+     26c:	40d70533          	sub	a0,a4,a3
+     270:	3591                	jal	b4 <__mulsi3>
+     272:	06400593          	li	a1,100
+     276:	3db9                	jal	d4 <__udivsi3>
+     278:	c4a4a023          	sw	a0,-960(s1)
+     27c:	c0048493          	addi	s1,s1,-1024
+     280:	0131                	addi	sp,sp,12
+     282:	b525                	j	aa <__riscv_restore_0>
+
+00000284 <TIM2_IRQHandler>:
+     284:	4585                	li	a1,1
+     286:	40000537          	lui	a0,0x40000
+     28a:	787000ef          	jal	ra,1210 <TIM_GetITStatus>
+     28e:	c919                	beqz	a0,2a4 <TIM2_IRQHandler+0x20>
+     290:	4585                	li	a1,1
+     292:	40000537          	lui	a0,0x40000
+     296:	793000ef          	jal	ra,1228 <TIM_ClearITPendingBit>
+     29a:	80818793          	addi	a5,gp,-2040 # 20000048 <tick_count>
+     29e:	4398                	lw	a4,0(a5)
+     2a0:	0705                	addi	a4,a4,1
+     2a2:	c398                	sw	a4,0(a5)
+     2a4:	30200073          	mret
+
+000002a8 <TIM2_Init>:
+     2a8:	df9ff2ef          	jal	t0,a0 <__riscv_save_0>
+     2ac:	1121                	addi	sp,sp,-24
+     2ae:	c02a                	sw	a0,0(sp)
+     2b0:	4585                	li	a1,1
+     2b2:	4505                	li	a0,1
+     2b4:	c602                	sw	zero,12(sp)
+     2b6:	c802                	sw	zero,16(sp)
+     2b8:	00011a23          	sh	zero,20(sp)
+     2bc:	c202                	sw	zero,4(sp)
+     2be:	c402                	sw	zero,8(sp)
+     2c0:	3f3000ef          	jal	ra,eb2 <RCC_APB1PeriphClockCmd>
+     2c4:	20000737          	lui	a4,0x20000
+     2c8:	01472503          	lw	a0,20(a4) # 20000014 <SystemCoreClock>
+     2cc:	6489                	lui	s1,0x2
+     2ce:	71048593          	addi	a1,s1,1808 # 2710 <_data_lma+0xcdc>
+     2d2:	3509                	jal	d4 <__udivsi3>
+     2d4:	4782                	lw	a5,0(sp)
+     2d6:	157d                	addi	a0,a0,-1
+     2d8:	01051413          	slli	s0,a0,0x10
+     2dc:	85be                	mv	a1,a5
+     2de:	71048513          	addi	a0,s1,1808
+     2e2:	3bcd                	jal	d4 <__udivsi3>
+     2e4:	157d                	addi	a0,a0,-1
+     2e6:	8041                	srli	s0,s0,0x10
+     2e8:	80e8                	sh	a0,16(sp)
+     2ea:	006c                	addi	a1,sp,12
+     2ec:	40000537          	lui	a0,0x40000
+     2f0:	8660                	sh	s0,12(sp)
+     2f2:	00011923          	sh	zero,18(sp)
+     2f6:	00011723          	sh	zero,14(sp)
+     2fa:	3f5000ef          	jal	ra,eee <TIM_TimeBaseInit>
+     2fe:	4585                	li	a1,1
+     300:	40000537          	lui	a0,0x40000
+     304:	725000ef          	jal	ra,1228 <TIM_ClearITPendingBit>
+     308:	4605                	li	a2,1
+     30a:	4585                	li	a1,1
+     30c:	40000537          	lui	a0,0x40000
+     310:	65d000ef          	jal	ra,116c <TIM_ITConfig>
+     314:	02600793          	li	a5,38
+     318:	827c                	sh	a5,4(sp)
+     31a:	0048                	addi	a0,sp,4
+     31c:	4785                	li	a5,1
+     31e:	c43e                	sw	a5,8(sp)
+     320:	00010323          	sb	zero,6(sp)
+     324:	247000ef          	jal	ra,d6a <NVIC_Init>
+     328:	4585                	li	a1,1
+     32a:	40000537          	lui	a0,0x40000
+     32e:	611000ef          	jal	ra,113e <TIM_Cmd>
+     332:	0161                	addi	sp,sp,24
+     334:	bb9d                	j	aa <__riscv_restore_0>
+
+00000336 <ADC_Function_Init>:
+     336:	d6bff2ef          	jal	t0,a0 <__riscv_save_0>
+     33a:	fdc10113          	addi	sp,sp,-36
+     33e:	4661                	li	a2,24
+     340:	4581                	li	a1,0
+     342:	0068                	addi	a0,sp,12
+     344:	3519                	jal	14a <memset>
+     346:	4585                	li	a1,1
+     348:	4511                	li	a0,4
+     34a:	c002                	sw	zero,0(sp)
+     34c:	c202                	sw	zero,4(sp)
+     34e:	c402                	sw	zero,8(sp)
+     350:	345000ef          	jal	ra,e94 <RCC_APB2PeriphClockCmd>
+     354:	4585                	li	a1,1
+     356:	20000513          	li	a0,512
+     35a:	33b000ef          	jal	ra,e94 <RCC_APB2PeriphClockCmd>
+     35e:	6531                	lui	a0,0xc
+     360:	27f000ef          	jal	ra,dde <RCC_ADCCLKConfig>
+     364:	40011537          	lui	a0,0x40011
+     368:	4791                	li	a5,4
+     36a:	858a                	mv	a1,sp
+     36c:	80050513          	addi	a0,a0,-2048 # 40010800 <__global_pointer$+0x2000ffc0>
+     370:	40012437          	lui	s0,0x40012
+     374:	807c                	sh	a5,0(sp)
+     376:	c402                	sw	zero,8(sp)
+     378:	099000ef          	jal	ra,c10 <GPIO_Init>
+     37c:	40040513          	addi	a0,s0,1024 # 40012400 <__global_pointer$+0x20011bc0>
+     380:	6fa000ef          	jal	ra,a7a <ADC_DeInit>
+     384:	000e07b7          	lui	a5,0xe0
+     388:	cc3e                	sw	a5,24(sp)
+     38a:	006c                	addi	a1,sp,12
+     38c:	4785                	li	a5,1
+     38e:	40040513          	addi	a0,s0,1024
+     392:	02f10023          	sb	a5,32(sp)
+     396:	c602                	sw	zero,12(sp)
+     398:	c802                	sw	zero,16(sp)
+     39a:	ca02                	sw	zero,20(sp)
+     39c:	ce02                	sw	zero,28(sp)
+     39e:	702000ef          	jal	ra,aa0 <ADC_Init>
+     3a2:	4585                	li	a1,1
+     3a4:	40040513          	addi	a0,s0,1024
+     3a8:	746000ef          	jal	ra,aee <ADC_Cmd>
+     3ac:	40040513          	addi	a0,s0,1024
+     3b0:	74e000ef          	jal	ra,afe <ADC_ResetCalibration>
+     3b4:	40040493          	addi	s1,s0,1024
+     3b8:	8526                	mv	a0,s1
+     3ba:	74e000ef          	jal	ra,b08 <ADC_GetResetCalibrationStatus>
+     3be:	fd6d                	bnez	a0,3b8 <ADC_Function_Init+0x82>
+     3c0:	40040513          	addi	a0,s0,1024
+     3c4:	40012437          	lui	s0,0x40012
+     3c8:	748000ef          	jal	ra,b10 <ADC_StartCalibration>
+     3cc:	40040413          	addi	s0,s0,1024 # 40012400 <__global_pointer$+0x20011bc0>
+     3d0:	8522                	mv	a0,s0
+     3d2:	748000ef          	jal	ra,b1a <ADC_GetCalibrationStatus>
+     3d6:	fd6d                	bnez	a0,3d0 <ADC_Function_Init+0x9a>
+     3d8:	02410113          	addi	sp,sp,36
+     3dc:	b1f9                	j	aa <__riscv_restore_0>
+
+000003de <analogRead>:
+     3de:	cc3ff2ef          	jal	t0,a0 <__riscv_save_0>
+     3e2:	40012437          	lui	s0,0x40012
+     3e6:	469d                	li	a3,7
+     3e8:	4605                	li	a2,1
+     3ea:	4581                	li	a1,0
+     3ec:	40040513          	addi	a0,s0,1024 # 40012400 <__global_pointer$+0x20011bc0>
+     3f0:	74a000ef          	jal	ra,b3a <ADC_RegularChannelConfig>
+     3f4:	4585                	li	a1,1
+     3f6:	40040513          	addi	a0,s0,1024
+     3fa:	728000ef          	jal	ra,b22 <ADC_SoftwareStartConvCmd>
+     3fe:	40040493          	addi	s1,s0,1024
+     402:	4589                	li	a1,2
+     404:	8526                	mv	a0,s1
+     406:	7f6000ef          	jal	ra,bfc <ADC_GetFlagStatus>
+     40a:	dd65                	beqz	a0,402 <analogRead+0x24>
+     40c:	40040513          	addi	a0,s0,1024
+     410:	7e4000ef          	jal	ra,bf4 <ADC_GetConversionValue>
+     414:	b959                	j	aa <__riscv_restore_0>
+
+00000416 <analogReadAverage>:
+     416:	c8bff2ef          	jal	t0,a0 <__riscv_save_0>
+     41a:	1171                	addi	sp,sp,-4
+     41c:	84aa                	mv	s1,a0
+     41e:	4581                	li	a1,0
+     420:	4401                	li	s0,0
+     422:	00959863          	bne	a1,s1,432 <analogReadAverage+0x1c>
+     426:	8522                	mv	a0,s0
+     428:	3175                	jal	d4 <__udivsi3>
+     42a:	0542                	slli	a0,a0,0x10
+     42c:	8141                	srli	a0,a0,0x10
+     42e:	0111                	addi	sp,sp,4
+     430:	b9ad                	j	aa <__riscv_restore_0>
+     432:	c02e                	sw	a1,0(sp)
+     434:	376d                	jal	3de <analogRead>
+     436:	4582                	lw	a1,0(sp)
+     438:	942a                	add	s0,s0,a0
+     43a:	0585                	addi	a1,a1,1
+     43c:	0ff5f593          	andi	a1,a1,255
+     440:	b7cd                	j	422 <analogReadAverage+0xc>
+
+00000442 <USARTx_CFG>:
+     442:	c5fff2ef          	jal	t0,a0 <__riscv_save_0>
+     446:	6511                	lui	a0,0x4
+     448:	1111                	addi	sp,sp,-28
+     44a:	4585                	li	a1,1
+     44c:	02050513          	addi	a0,a0,32 # 4020 <_data_lma+0x25ec>
+     450:	c002                	sw	zero,0(sp)
+     452:	c202                	sw	zero,4(sp)
+     454:	c402                	sw	zero,8(sp)
+     456:	c602                	sw	zero,12(sp)
+     458:	c802                	sw	zero,16(sp)
+     45a:	ca02                	sw	zero,20(sp)
+     45c:	cc02                	sw	zero,24(sp)
+     45e:	237000ef          	jal	ra,e94 <RCC_APB2PeriphClockCmd>
+     462:	02000793          	li	a5,32
+     466:	807c                	sh	a5,0(sp)
+     468:	40011437          	lui	s0,0x40011
+     46c:	478d                	li	a5,3
+     46e:	c23e                	sw	a5,4(sp)
+     470:	858a                	mv	a1,sp
+     472:	47e1                	li	a5,24
+     474:	40040513          	addi	a0,s0,1024 # 40011400 <__global_pointer$+0x20010bc0>
+     478:	c43e                	sw	a5,8(sp)
+     47a:	796000ef          	jal	ra,c10 <GPIO_Init>
+     47e:	04000793          	li	a5,64
+     482:	807c                	sh	a5,0(sp)
+     484:	858a                	mv	a1,sp
+     486:	4791                	li	a5,4
+     488:	40040513          	addi	a0,s0,1024
+     48c:	c43e                	sw	a5,8(sp)
+     48e:	782000ef          	jal	ra,c10 <GPIO_Init>
+     492:	67f1                	lui	a5,0x1c
+     494:	40014437          	lui	s0,0x40014
+     498:	20078793          	addi	a5,a5,512 # 1c200 <_data_lma+0x1a7cc>
+     49c:	c63e                	sw	a5,12(sp)
+     49e:	006c                	addi	a1,sp,12
+     4a0:	000c07b7          	lui	a5,0xc0
+     4a4:	80040513          	addi	a0,s0,-2048 # 40013800 <__global_pointer$+0x20012fc0>
+     4a8:	ca3e                	sw	a5,20(sp)
+     4aa:	c802                	sw	zero,16(sp)
+     4ac:	00011c23          	sh	zero,24(sp)
+     4b0:	585000ef          	jal	ra,1234 <USART_Init>
+     4b4:	4585                	li	a1,1
+     4b6:	80040513          	addi	a0,s0,-2048
+     4ba:	647000ef          	jal	ra,1300 <USART_Cmd>
+     4be:	0171                	addi	sp,sp,28
+     4c0:	b6ed                	j	aa <__riscv_restore_0>
+
+000004c2 <GPIO_INIT>:
+     4c2:	bdfff2ef          	jal	t0,a0 <__riscv_save_0>
+     4c6:	1151                	addi	sp,sp,-12
+     4c8:	44c1                	li	s1,16
+     4ca:	478d                	li	a5,3
+     4cc:	4585                	li	a1,1
+     4ce:	4541                	li	a0,16
+     4d0:	40011437          	lui	s0,0x40011
+     4d4:	c426                	sw	s1,8(sp)
+     4d6:	c23e                	sw	a5,4(sp)
+     4d8:	c002                	sw	zero,0(sp)
+     4da:	1bb000ef          	jal	ra,e94 <RCC_APB2PeriphClockCmd>
+     4de:	4791                	li	a5,4
+     4e0:	858a                	mv	a1,sp
+     4e2:	40040513          	addi	a0,s0,1024 # 40011400 <__global_pointer$+0x20010bc0>
+     4e6:	807c                	sh	a5,0(sp)
+     4e8:	728000ef          	jal	ra,c10 <GPIO_Init>
+     4ec:	4585                	li	a1,1
+     4ee:	02000513          	li	a0,32
+     4f2:	1a3000ef          	jal	ra,e94 <RCC_APB2PeriphClockCmd>
+     4f6:	858a                	mv	a1,sp
+     4f8:	40040513          	addi	a0,s0,1024
+     4fc:	8064                	sh	s1,0(sp)
+     4fe:	712000ef          	jal	ra,c10 <GPIO_Init>
+     502:	4785                	li	a5,1
+     504:	807c                	sh	a5,0(sp)
+     506:	858a                	mv	a1,sp
+     508:	04800793          	li	a5,72
+     50c:	40040513          	addi	a0,s0,1024
+     510:	c43e                	sw	a5,8(sp)
+     512:	6fe000ef          	jal	ra,c10 <GPIO_Init>
+     516:	4585                	li	a1,1
+     518:	4511                	li	a0,4
+     51a:	17b000ef          	jal	ra,e94 <RCC_APB2PeriphClockCmd>
+     51e:	4789                	li	a5,2
+     520:	858a                	mv	a1,sp
+     522:	80040513          	addi	a0,s0,-2048
+     526:	c426                	sw	s1,8(sp)
+     528:	807c                	sh	a5,0(sp)
+     52a:	6e6000ef          	jal	ra,c10 <GPIO_Init>
+     52e:	0131                	addi	sp,sp,12
+     530:	bead                	j	aa <__riscv_restore_0>
+
+00000532 <TIM1_PWM_RGB_Init>:
+     532:	b6fff2ef          	jal	t0,a0 <__riscv_save_0>
+     536:	6505                	lui	a0,0x1
+     538:	fd810113          	addi	sp,sp,-40
+     53c:	4585                	li	a1,1
+     53e:	83150513          	addi	a0,a0,-1999 # 831 <main+0x1b5>
+     542:	c602                	sw	zero,12(sp)
+     544:	c802                	sw	zero,16(sp)
+     546:	ca02                	sw	zero,20(sp)
+     548:	c002                	sw	zero,0(sp)
+     54a:	c202                	sw	zero,4(sp)
+     54c:	00011423          	sh	zero,8(sp)
+     550:	cc02                	sw	zero,24(sp)
+     552:	ce02                	sw	zero,28(sp)
+     554:	d002                	sw	zero,32(sp)
+     556:	d202                	sw	zero,36(sp)
+     558:	13d000ef          	jal	ra,e94 <RCC_APB2PeriphClockCmd>
+     55c:	00160537          	lui	a0,0x160
+     560:	4585                	li	a1,1
+     562:	04050513          	addi	a0,a0,64 # 160040 <_data_lma+0x15e60c>
+     566:	73a000ef          	jal	ra,ca0 <GPIO_PinRemapConfig>
+     56a:	0c100793          	li	a5,193
+     56e:	867c                	sh	a5,12(sp)
+     570:	47e1                	li	a5,24
+     572:	ca3e                	sw	a5,20(sp)
+     574:	006c                	addi	a1,sp,12
+     576:	478d                	li	a5,3
+     578:	40011537          	lui	a0,0x40011
+     57c:	40013437          	lui	s0,0x40013
+     580:	c83e                	sw	a5,16(sp)
+     582:	2579                	jal	c10 <GPIO_Init>
+     584:	02f00793          	li	a5,47
+     588:	3e700493          	li	s1,999
+     58c:	858a                	mv	a1,sp
+     58e:	c0040513          	addi	a0,s0,-1024 # 40012c00 <__global_pointer$+0x200123c0>
+     592:	c03e                	sw	a5,0(sp)
+     594:	c226                	sw	s1,4(sp)
+     596:	159000ef          	jal	ra,eee <TIM_TimeBaseInit>
+     59a:	40011537          	lui	a0,0x40011
+     59e:	47a1                	li	a5,8
+     5a0:	006c                	addi	a1,sp,12
+     5a2:	40050513          	addi	a0,a0,1024 # 40011400 <__global_pointer$+0x20010bc0>
+     5a6:	867c                	sh	a5,12(sp)
+     5a8:	25a5                	jal	c10 <GPIO_Init>
+     5aa:	67c1                	lui	a5,0x10
+     5ac:	07078793          	addi	a5,a5,112 # 10070 <_data_lma+0xe63c>
+     5b0:	082c                	addi	a1,sp,24
+     5b2:	c0040513          	addi	a0,s0,-1024
+     5b6:	cc3e                	sw	a5,24(sp)
+     5b8:	87e4                	sh	s1,30(sp)
+     5ba:	02011023          	sh	zero,32(sp)
+     5be:	17f000ef          	jal	ra,f3c <TIM_OC1Init>
+     5c2:	082c                	addi	a1,sp,24
+     5c4:	c0040513          	addi	a0,s0,-1024
+     5c8:	1df000ef          	jal	ra,fa6 <TIM_OC2Init>
+     5cc:	082c                	addi	a1,sp,24
+     5ce:	c0040513          	addi	a0,s0,-1024
+     5d2:	26b000ef          	jal	ra,103c <TIM_OC3Init>
+     5d6:	082c                	addi	a1,sp,24
+     5d8:	c0040513          	addi	a0,s0,-1024
+     5dc:	2f5000ef          	jal	ra,10d0 <TIM_OC4Init>
+     5e0:	c0040513          	addi	a0,s0,-1024
+     5e4:	4585                	li	a1,1
+     5e6:	371000ef          	jal	ra,1156 <TIM_CtrlPWMOutputs>
+     5ea:	c0040513          	addi	a0,s0,-1024
+     5ee:	45a1                	li	a1,8
+     5f0:	3d9000ef          	jal	ra,11c8 <TIM_OC1PreloadConfig>
+     5f4:	c0040513          	addi	a0,s0,-1024
+     5f8:	45a1                	li	a1,8
+     5fa:	3dd000ef          	jal	ra,11d6 <TIM_OC2PreloadConfig>
+     5fe:	c0040513          	addi	a0,s0,-1024
+     602:	45a1                	li	a1,8
+     604:	3e9000ef          	jal	ra,11ec <TIM_OC3PreloadConfig>
+     608:	c0040513          	addi	a0,s0,-1024
+     60c:	45a1                	li	a1,8
+     60e:	3ed000ef          	jal	ra,11fa <TIM_OC4PreloadConfig>
+     612:	c0040513          	addi	a0,s0,-1024
+     616:	4585                	li	a1,1
+     618:	367000ef          	jal	ra,117e <TIM_ARRPreloadConfig>
+     61c:	c0040513          	addi	a0,s0,-1024
+     620:	4585                	li	a1,1
+     622:	38f000ef          	jal	ra,11b0 <TIM_CCPreloadControl>
+     626:	c0040513          	addi	a0,s0,-1024
+     62a:	4585                	li	a1,1
+     62c:	36d000ef          	jal	ra,1198 <TIM_SelectCOM>
+     630:	4585                	li	a1,1
+     632:	c0040513          	addi	a0,s0,-1024
+     636:	309000ef          	jal	ra,113e <TIM_Cmd>
+     63a:	02810113          	addi	sp,sp,40
+     63e:	b4b5                	j	aa <__riscv_restore_0>
+
+00000640 <ledGreen>:
+     640:	a61ff2ef          	jal	t0,a0 <__riscv_save_0>
+     644:	862a                	mv	a2,a0
+     646:	40011537          	lui	a0,0x40011
+     64a:	45c1                	li	a1,16
+     64c:	40050513          	addi	a0,a0,1024 # 40011400 <__global_pointer$+0x20010bc0>
+     650:	2599                	jal	c96 <GPIO_WriteBit>
+     652:	bca1                	j	aa <__riscv_restore_0>
+
+00000654 <ledRed>:
+     654:	a4dff2ef          	jal	t0,a0 <__riscv_save_0>
+     658:	862a                	mv	a2,a0
+     65a:	40011537          	lui	a0,0x40011
+     65e:	4589                	li	a1,2
+     660:	80050513          	addi	a0,a0,-2048 # 40010800 <__global_pointer$+0x2000ffc0>
+     664:	2d0d                	jal	c96 <GPIO_WriteBit>
+     666:	b491                	j	aa <__riscv_restore_0>
+
+00000668 <ledBlue>:
+     668:	a39ff2ef          	jal	t0,a0 <__riscv_save_0>
+     66c:	862a                	mv	a2,a0
+     66e:	40011537          	lui	a0,0x40011
+     672:	4591                	li	a1,4
+     674:	40050513          	addi	a0,a0,1024 # 40011400 <__global_pointer$+0x20010bc0>
+     678:	2d39                	jal	c96 <GPIO_WriteBit>
+     67a:	bc05                	j	aa <__riscv_restore_0>
+
+0000067c <main>:
+     67c:	a25ff2ef          	jal	t0,a0 <__riscv_save_0>
+     680:	1141                	addi	sp,sp,-16
+     682:	4505                	li	a0,1
+     684:	25c5                	jal	d64 <NVIC_PriorityGroupConfig>
+     686:	2cd9                	jal	95c <SystemCoreClockUpdate>
+     688:	4a1000ef          	jal	ra,1328 <Delay_Init>
+     68c:	4529                	li	a0,10
+     68e:	3929                	jal	2a8 <TIM2_Init>
+     690:	6571                	lui	a0,0x1c
+     692:	20050513          	addi	a0,a0,512 # 1c200 <_data_lma+0x1a7cc>
+     696:	501000ef          	jal	ra,1396 <USART_Printf_Init>
+     69a:	3365                	jal	442 <USARTx_CFG>
+     69c:	200007b7          	lui	a5,0x20000
+     6a0:	0147a583          	lw	a1,20(a5) # 20000014 <SystemCoreClock>
+     6a4:	00002537          	lui	a0,0x2
+     6a8:	9f050513          	addi	a0,a0,-1552 # 19f0 <printf+0x22>
+     6ac:	322010ef          	jal	ra,19ce <printf>
+     6b0:	2b99                	jal	c06 <DBGMCU_GetCHIPID>
+     6b2:	85aa                	mv	a1,a0
+     6b4:	00002537          	lui	a0,0x2
+     6b8:	a0050513          	addi	a0,a0,-1536 # 1a00 <printf+0x32>
+     6bc:	312010ef          	jal	ra,19ce <printf>
+     6c0:	3509                	jal	4c2 <GPIO_INIT>
+     6c2:	40011537          	lui	a0,0x40011
+     6c6:	4585                	li	a1,1
+     6c8:	40050513          	addi	a0,a0,1024 # 40011400 <__global_pointer$+0x20010bc0>
+     6cc:	23c1                	jal	c8c <GPIO_ReadInputDataBit>
+     6ce:	157d                	addi	a0,a0,-1
+     6d0:	00153513          	seqz	a0,a0
+     6d4:	20000437          	lui	s0,0x20000
+     6d8:	00a40023          	sb	a0,0(s0) # 20000000 <_highcode_vma_end>
+     6dc:	39a9                	jal	336 <ADC_Function_Init>
+     6de:	3d91                	jal	532 <TIM1_PWM_RGB_Init>
+     6e0:	00040793          	mv	a5,s0
+     6e4:	c402                	sw	zero,8(sp)
+     6e6:	c202                	sw	zero,4(sp)
+     6e8:	c63e                	sw	a5,12(sp)
+     6ea:	4401                	li	s0,0
+     6ec:	4521                	li	a0,8
+     6ee:	3325                	jal	416 <analogReadAverage>
+     6f0:	200007b7          	lui	a5,0x20000
+     6f4:	04078493          	addi	s1,a5,64 # 20000040 <_edata>
+     6f8:	a08a                	sh	a0,0(s1)
+     6fa:	4505                	li	a0,1
+     6fc:	37b5                	jal	668 <ledBlue>
+     6fe:	06400513          	li	a0,100
+     702:	45b000ef          	jal	ra,135c <Delay_Us>
+     706:	4521                	li	a0,8
+     708:	3339                	jal	416 <analogReadAverage>
+     70a:	209e                	lhu	a5,0(s1)
+     70c:	20000737          	lui	a4,0x20000
+     710:	0405                	addi	s0,s0,1
+     712:	8d1d                	sub	a0,a0,a5
+     714:	41f55793          	srai	a5,a0,0x1f
+     718:	8d3d                	xor	a0,a0,a5
+     71a:	8d1d                	sub	a0,a0,a5
+     71c:	0542                	slli	a0,a0,0x10
+     71e:	04270793          	addi	a5,a4,66 # 20000042 <blue>
+     722:	8141                	srli	a0,a0,0x10
+     724:	a38a                	sh	a0,0(a5)
+     726:	4501                	li	a0,0
+     728:	3781                	jal	668 <ledBlue>
+     72a:	4505                	li	a0,1
+     72c:	3f11                	jal	640 <ledGreen>
+     72e:	06400513          	li	a0,100
+     732:	42b000ef          	jal	ra,135c <Delay_Us>
+     736:	4521                	li	a0,8
+     738:	39f9                	jal	416 <analogReadAverage>
+     73a:	209e                	lhu	a5,0(s1)
+     73c:	20000337          	lui	t1,0x20000
+     740:	8d1d                	sub	a0,a0,a5
+     742:	41f55793          	srai	a5,a0,0x1f
+     746:	8d3d                	xor	a0,a0,a5
+     748:	8d1d                	sub	a0,a0,a5
+     74a:	0542                	slli	a0,a0,0x10
+     74c:	04430793          	addi	a5,t1,68 # 20000044 <green>
+     750:	8141                	srli	a0,a0,0x10
+     752:	a38a                	sh	a0,0(a5)
+     754:	4501                	li	a0,0
+     756:	35ed                	jal	640 <ledGreen>
+     758:	4505                	li	a0,1
+     75a:	3ded                	jal	654 <ledRed>
+     75c:	06400513          	li	a0,100
+     760:	3fd000ef          	jal	ra,135c <Delay_Us>
+     764:	4521                	li	a0,8
+     766:	3945                	jal	416 <analogReadAverage>
+     768:	209e                	lhu	a5,0(s1)
+     76a:	200004b7          	lui	s1,0x20000
+     76e:	8d1d                	sub	a0,a0,a5
+     770:	41f55793          	srai	a5,a0,0x1f
+     774:	8d3d                	xor	a0,a0,a5
+     776:	8d1d                	sub	a0,a0,a5
+     778:	0542                	slli	a0,a0,0x10
+     77a:	04648793          	addi	a5,s1,70 # 20000046 <red>
+     77e:	8141                	srli	a0,a0,0x10
+     780:	a38a                	sh	a0,0(a5)
+     782:	4501                	li	a0,0
+     784:	3dc1                	jal	654 <ledRed>
+     786:	06400513          	li	a0,100
+     78a:	3d3000ef          	jal	ra,135c <Delay_Us>
+     78e:	4732                	lw	a4,12(sp)
+     790:	200007b7          	lui	a5,0x20000
+     794:	20000337          	lui	t1,0x20000
+     798:	2310                	lbu	a2,0(a4)
+     79a:	20000737          	lui	a4,0x20000
+     79e:	04078793          	addi	a5,a5,64 # 20000040 <_edata>
+     7a2:	04270713          	addi	a4,a4,66 # 20000042 <blue>
+     7a6:	04430313          	addi	t1,t1,68 # 20000044 <green>
+     7aa:	04648493          	addi	s1,s1,70
+     7ae:	ea3d                	bnez	a2,824 <main+0x1a8>
+     7b0:	208a                	lhu	a0,0(s1)
+     7b2:	00035583          	lhu	a1,0(t1)
+     7b6:	2312                	lhu	a2,0(a4)
+     7b8:	2396                	lhu	a3,0(a5)
+     7ba:	0ff5f593          	andi	a1,a1,255
+     7be:	0ff67613          	andi	a2,a2,255
+     7c2:	0ff6f693          	andi	a3,a3,255
+     7c6:	0ff57513          	andi	a0,a0,255
+     7ca:	3c2d                	jal	204 <TIM1_SetDutyAll>
+     7cc:	200007b7          	lui	a5,0x20000
+     7d0:	20000737          	lui	a4,0x20000
+     7d4:	200006b7          	lui	a3,0x20000
+     7d8:	04078793          	addi	a5,a5,64 # 20000040 <_edata>
+     7dc:	04270713          	addi	a4,a4,66 # 20000042 <blue>
+     7e0:	04468313          	addi	t1,a3,68 # 20000044 <green>
+     7e4:	80818693          	addi	a3,gp,-2040 # 20000048 <tick_count>
+     7e8:	4290                	lw	a2,0(a3)
+     7ea:	45a2                	lw	a1,8(sp)
+     7ec:	f0b600e3          	beq	a2,a1,6ec <main+0x70>
+     7f0:	4294                	lw	a3,0(a3)
+     7f2:	c436                	sw	a3,8(sp)
+     7f4:	00241693          	slli	a3,s0,0x2
+     7f8:	9436                	add	s0,s0,a3
+     7fa:	4692                	lw	a3,4(sp)
+     7fc:	0406                	slli	s0,s0,0x1
+     7fe:	0086f363          	bgeu	a3,s0,804 <main+0x188>
+     802:	c222                	sw	s0,4(sp)
+     804:	208e                	lhu	a1,0(s1)
+     806:	00035603          	lhu	a2,0(t1)
+     80a:	2316                	lhu	a3,0(a4)
+     80c:	239a                	lhu	a4,0(a5)
+     80e:	47b2                	lw	a5,12(sp)
+     810:	00002537          	lui	a0,0x2
+     814:	a1050513          	addi	a0,a0,-1520 # 1a10 <printf+0x42>
+     818:	239c                	lbu	a5,0(a5)
+     81a:	c03e                	sw	a5,0(sp)
+     81c:	4792                	lw	a5,4(sp)
+     81e:	1b0010ef          	jal	ra,19ce <printf>
+     822:	b5e1                	j	6ea <main+0x6e>
+     824:	2096                	lhu	a3,0(s1)
+     826:	02800613          	li	a2,40
+     82a:	06400513          	li	a0,100
+     82e:	00d66363          	bltu	a2,a3,834 <main+0x1b8>
+     832:	4501                	li	a0,0
+     834:	00035683          	lhu	a3,0(t1)
+     838:	02800613          	li	a2,40
+     83c:	06400593          	li	a1,100
+     840:	00d66363          	bltu	a2,a3,846 <main+0x1ca>
+     844:	4581                	li	a1,0
+     846:	2316                	lhu	a3,0(a4)
+     848:	02800293          	li	t0,40
+     84c:	06400613          	li	a2,100
+     850:	00d2e363          	bltu	t0,a3,856 <main+0x1da>
+     854:	4601                	li	a2,0
+     856:	2396                	lhu	a3,0(a5)
+     858:	0ff6f693          	andi	a3,a3,255
+     85c:	9a9ff0ef          	jal	ra,204 <TIM1_SetDutyAll>
+     860:	200007b7          	lui	a5,0x20000
+     864:	04478313          	addi	t1,a5,68 # 20000044 <green>
+     868:	200007b7          	lui	a5,0x20000
+     86c:	04278713          	addi	a4,a5,66 # 20000042 <blue>
+     870:	200007b7          	lui	a5,0x20000
+     874:	04078793          	addi	a5,a5,64 # 20000040 <_edata>
+     878:	b7b5                	j	7e4 <main+0x168>
+
+0000087a <SystemInit>:
+     87a:	827ff2ef          	jal	t0,a0 <__riscv_save_0>
+     87e:	40021437          	lui	s0,0x40021
+     882:	401c                	lw	a5,0(s0)
+     884:	f8ff0737          	lui	a4,0xf8ff0
+     888:	4541                	li	a0,16
+     88a:	0017e793          	ori	a5,a5,1
+     88e:	c01c                	sw	a5,0(s0)
+     890:	405c                	lw	a5,4(s0)
+     892:	8ff9                	and	a5,a5,a4
+     894:	c05c                	sw	a5,4(s0)
+     896:	401c                	lw	a5,0(s0)
+     898:	fef70737          	lui	a4,0xfef70
+     89c:	177d                	addi	a4,a4,-1
+     89e:	8ff9                	and	a5,a5,a4
+     8a0:	c01c                	sw	a5,0(s0)
+     8a2:	401c                	lw	a5,0(s0)
+     8a4:	fffc0737          	lui	a4,0xfffc0
+     8a8:	177d                	addi	a4,a4,-1
+     8aa:	8ff9                	and	a5,a5,a4
+     8ac:	c01c                	sw	a5,0(s0)
+     8ae:	405c                	lw	a5,4(s0)
+     8b0:	7741                	lui	a4,0xffff0
+     8b2:	177d                	addi	a4,a4,-1
+     8b4:	8ff9                	and	a5,a5,a4
+     8b6:	c05c                	sw	a5,4(s0)
+     8b8:	009f07b7          	lui	a5,0x9f0
+     8bc:	c41c                	sw	a5,8(s0)
+     8be:	2339                	jal	dcc <RCC_AdjustHSICalibrationValue>
+     8c0:	4c1c                	lw	a5,24(s0)
+     8c2:	0207e793          	ori	a5,a5,32
+     8c6:	cc1c                	sw	a5,24(s0)
+     8c8:	400117b7          	lui	a5,0x40011
+     8cc:	4007a703          	lw	a4,1024(a5) # 40011400 <__global_pointer$+0x20010bc0>
+     8d0:	40078693          	addi	a3,a5,1024
+     8d4:	f0f77713          	andi	a4,a4,-241
+     8d8:	40e7a023          	sw	a4,1024(a5)
+     8dc:	4007a703          	lw	a4,1024(a5)
+     8e0:	08076713          	ori	a4,a4,128
+     8e4:	40e7a023          	sw	a4,1024(a5)
+     8e8:	4789                	li	a5,2
+     8ea:	ca9c                	sw	a5,16(a3)
+     8ec:	1ffff7b7          	lui	a5,0x1ffff
+     8f0:	7d47c503          	lbu	a0,2004(a5) # 1ffff7d4 <_data_lma+0x1fffdda0>
+     8f4:	0ff00793          	li	a5,255
+     8f8:	00f50463          	beq	a0,a5,900 <SystemInit+0x86>
+     8fc:	897d                	andi	a0,a0,31
+     8fe:	21f9                	jal	dcc <RCC_AdjustHSICalibrationValue>
+     900:	400227b7          	lui	a5,0x40022
+     904:	4398                	lw	a4,0(a5)
+     906:	76c1                	lui	a3,0xffff0
+     908:	16fd                	addi	a3,a3,-1
+     90a:	9b71                	andi	a4,a4,-4
+     90c:	c398                	sw	a4,0(a5)
+     90e:	4398                	lw	a4,0(a5)
+     910:	00176713          	ori	a4,a4,1
+     914:	c398                	sw	a4,0(a5)
+     916:	400217b7          	lui	a5,0x40021
+     91a:	43d8                	lw	a4,4(a5)
+     91c:	c3d8                	sw	a4,4(a5)
+     91e:	43d8                	lw	a4,4(a5)
+     920:	8f75                	and	a4,a4,a3
+     922:	c3d8                	sw	a4,4(a5)
+     924:	43d8                	lw	a4,4(a5)
+     926:	010006b7          	lui	a3,0x1000
+     92a:	c3d8                	sw	a4,4(a5)
+     92c:	4398                	lw	a4,0(a5)
+     92e:	8f55                	or	a4,a4,a3
+     930:	c398                	sw	a4,0(a5)
+     932:	4398                	lw	a4,0(a5)
+     934:	00671693          	slli	a3,a4,0x6
+     938:	fe06dde3          	bgez	a3,932 <SystemInit+0xb8>
+     93c:	43d8                	lw	a4,4(a5)
+     93e:	400216b7          	lui	a3,0x40021
+     942:	9b71                	andi	a4,a4,-4
+     944:	c3d8                	sw	a4,4(a5)
+     946:	43d8                	lw	a4,4(a5)
+     948:	00276713          	ori	a4,a4,2
+     94c:	c3d8                	sw	a4,4(a5)
+     94e:	4721                	li	a4,8
+     950:	42dc                	lw	a5,4(a3)
+     952:	8bb1                	andi	a5,a5,12
+     954:	fee79ee3          	bne	a5,a4,950 <SystemInit+0xd6>
+     958:	f52ff06f          	j	aa <__riscv_restore_0>
+
+0000095c <SystemCoreClockUpdate>:
+     95c:	f44ff2ef          	jal	t0,a0 <__riscv_save_0>
+     960:	40021737          	lui	a4,0x40021
+     964:	435c                	lw	a5,4(a4)
+     966:	20000437          	lui	s0,0x20000
+     96a:	4691                	li	a3,4
+     96c:	8bb1                	andi	a5,a5,12
+     96e:	01440413          	addi	s0,s0,20 # 20000014 <SystemCoreClock>
+     972:	00d78563          	beq	a5,a3,97c <SystemCoreClockUpdate+0x20>
+     976:	46a1                	li	a3,8
+     978:	04d78263          	beq	a5,a3,9bc <SystemCoreClockUpdate+0x60>
+     97c:	016e37b7          	lui	a5,0x16e3
+     980:	60078793          	addi	a5,a5,1536 # 16e3600 <_data_lma+0x16e1bcc>
+     984:	c01c                	sw	a5,0(s0)
+     986:	400216b7          	lui	a3,0x40021
+     98a:	42dc                	lw	a5,4(a3)
+     98c:	4008                	lw	a0,0(s0)
+     98e:	8391                	srli	a5,a5,0x4
+     990:	00f7f713          	andi	a4,a5,15
+     994:	200007b7          	lui	a5,0x20000
+     998:	00478793          	addi	a5,a5,4 # 20000004 <AHBPrescTable>
+     99c:	97ba                	add	a5,a5,a4
+     99e:	238c                	lbu	a1,0(a5)
+     9a0:	42dc                	lw	a5,4(a3)
+     9a2:	0ff5f593          	andi	a1,a1,255
+     9a6:	0807f793          	andi	a5,a5,128
+     9aa:	00b55733          	srl	a4,a0,a1
+     9ae:	e781                	bnez	a5,9b6 <SystemCoreClockUpdate+0x5a>
+     9b0:	f24ff0ef          	jal	ra,d4 <__udivsi3>
+     9b4:	872a                	mv	a4,a0
+     9b6:	c018                	sw	a4,0(s0)
+     9b8:	ef2ff06f          	j	aa <__riscv_restore_0>
+     9bc:	435c                	lw	a5,4(a4)
+     9be:	02dc77b7          	lui	a5,0x2dc7
+     9c2:	c0078793          	addi	a5,a5,-1024 # 2dc6c00 <_data_lma+0x2dc51cc>
+     9c6:	bf7d                	j	984 <SystemCoreClockUpdate+0x28>
+
+000009c8 <ADC1_IRQHandler>:
+     9c8:	a001                	j	9c8 <ADC1_IRQHandler>
+
+000009ca <handle_reset>:
+     9ca:	20000197          	auipc	gp,0x20000
+     9ce:	e7618193          	addi	gp,gp,-394 # 20000840 <__global_pointer$>
+     9d2:	fc018113          	addi	sp,gp,-64 # 20000800 <_eusrstack>
+     9d6:	0a000513          	li	a0,160
+     9da:	1ffff597          	auipc	a1,0x1ffff
+     9de:	62658593          	addi	a1,a1,1574 # 20000000 <_highcode_vma_end>
+     9e2:	1ffff617          	auipc	a2,0x1ffff
+     9e6:	61e60613          	addi	a2,a2,1566 # 20000000 <_highcode_vma_end>
+     9ea:	00c5fa63          	bgeu	a1,a2,9fe <handle_reset+0x34>
+     9ee:	00052283          	lw	t0,0(a0)
+     9f2:	0055a023          	sw	t0,0(a1)
+     9f6:	0511                	addi	a0,a0,4
+     9f8:	0591                	addi	a1,a1,4
+     9fa:	fec5eae3          	bltu	a1,a2,9ee <handle_reset+0x24>
+     9fe:	00001517          	auipc	a0,0x1
+     a02:	03650513          	addi	a0,a0,54 # 1a34 <_data_lma>
+     a06:	1ffff597          	auipc	a1,0x1ffff
+     a0a:	5fa58593          	addi	a1,a1,1530 # 20000000 <_highcode_vma_end>
+     a0e:	1ffff617          	auipc	a2,0x1ffff
+     a12:	63260613          	addi	a2,a2,1586 # 20000040 <_edata>
+     a16:	00c5fa63          	bgeu	a1,a2,a2a <handle_reset+0x60>
+     a1a:	00052283          	lw	t0,0(a0)
+     a1e:	0055a023          	sw	t0,0(a1)
+     a22:	0511                	addi	a0,a0,4
+     a24:	0591                	addi	a1,a1,4
+     a26:	fec5eae3          	bltu	a1,a2,a1a <handle_reset+0x50>
+     a2a:	1ffff517          	auipc	a0,0x1ffff
+     a2e:	61650513          	addi	a0,a0,1558 # 20000040 <_edata>
+     a32:	81418593          	addi	a1,gp,-2028 # 20000054 <_ebss>
+     a36:	00b57763          	bgeu	a0,a1,a44 <handle_reset+0x7a>
+     a3a:	00052023          	sw	zero,0(a0)
+     a3e:	0511                	addi	a0,a0,4
+     a40:	feb56de3          	bltu	a0,a1,a3a <handle_reset+0x70>
+     a44:	000022b7          	lui	t0,0x2
+     a48:	88028293          	addi	t0,t0,-1920 # 1880 <print+0x204>
+     a4c:	30029073          	csrw	mstatus,t0
+     a50:	428d                	li	t0,3
+     a52:	80429073          	csrw	0x804,t0
+     a56:	fffff297          	auipc	t0,0xfffff
+     a5a:	5aa28293          	addi	t0,t0,1450 # 0 <_sinit>
+     a5e:	0032e293          	ori	t0,t0,3
+     a62:	30529073          	csrw	mtvec,t0
+     a66:	e15ff0ef          	jal	ra,87a <SystemInit>
+     a6a:	00000297          	auipc	t0,0x0
+     a6e:	c1228293          	addi	t0,t0,-1006 # 67c <main>
+     a72:	34129073          	csrw	mepc,t0
+     a76:	30200073          	mret
+
+00000a7a <ADC_DeInit>:
+     a7a:	400127b7          	lui	a5,0x40012
+     a7e:	40078793          	addi	a5,a5,1024 # 40012400 <__global_pointer$+0x20011bc0>
+     a82:	00f51e63          	bne	a0,a5,a9e <ADC_DeInit+0x24>
+     a86:	e1aff2ef          	jal	t0,a0 <__riscv_save_0>
+     a8a:	4585                	li	a1,1
+     a8c:	20000513          	li	a0,512
+     a90:	2181                	jal	ed0 <RCC_APB2PeriphResetCmd>
+     a92:	4581                	li	a1,0
+     a94:	20000513          	li	a0,512
+     a98:	2925                	jal	ed0 <RCC_APB2PeriphResetCmd>
+     a9a:	e10ff06f          	j	aa <__riscv_restore_0>
+     a9e:	8082                	ret
+
+00000aa0 <ADC_Init>:
+     aa0:	415c                	lw	a5,4(a0)
+     aa2:	fff10737          	lui	a4,0xfff10
+     aa6:	eff70713          	addi	a4,a4,-257 # fff0feff <__global_pointer$+0xdff0f6bf>
+     aaa:	8f7d                	and	a4,a4,a5
+     aac:	41dc                	lw	a5,4(a1)
+     aae:	4194                	lw	a3,0(a1)
+     ab0:	07a2                	slli	a5,a5,0x8
+     ab2:	8fd5                	or	a5,a5,a3
+     ab4:	8fd9                	or	a5,a5,a4
+     ab6:	c15c                	sw	a5,4(a0)
+     ab8:	451c                	lw	a5,8(a0)
+     aba:	fff1f737          	lui	a4,0xfff1f
+     abe:	7fd70713          	addi	a4,a4,2045 # fff1f7fd <__global_pointer$+0xdff1efbd>
+     ac2:	45d4                	lw	a3,12(a1)
+     ac4:	8f7d                	and	a4,a4,a5
+     ac6:	499c                	lw	a5,16(a1)
+     ac8:	8fd5                	or	a5,a5,a3
+     aca:	4594                	lw	a3,8(a1)
+     acc:	0686                	slli	a3,a3,0x1
+     ace:	8fd5                	or	a5,a5,a3
+     ad0:	8fd9                	or	a5,a5,a4
+     ad2:	c51c                	sw	a5,8(a0)
+     ad4:	555c                	lw	a5,44(a0)
+     ad6:	ff100737          	lui	a4,0xff100
+     ada:	177d                	addi	a4,a4,-1
+     adc:	8f7d                	and	a4,a4,a5
+     ade:	29dc                	lbu	a5,20(a1)
+     ae0:	17fd                	addi	a5,a5,-1
+     ae2:	0ff7f793          	andi	a5,a5,255
+     ae6:	07d2                	slli	a5,a5,0x14
+     ae8:	8fd9                	or	a5,a5,a4
+     aea:	d55c                	sw	a5,44(a0)
+     aec:	8082                	ret
+
+00000aee <ADC_Cmd>:
+     aee:	451c                	lw	a5,8(a0)
+     af0:	c589                	beqz	a1,afa <ADC_Cmd+0xc>
+     af2:	0017e793          	ori	a5,a5,1
+     af6:	c51c                	sw	a5,8(a0)
+     af8:	8082                	ret
+     afa:	9bf9                	andi	a5,a5,-2
+     afc:	bfed                	j	af6 <ADC_Cmd+0x8>
+
+00000afe <ADC_ResetCalibration>:
+     afe:	451c                	lw	a5,8(a0)
+     b00:	0087e793          	ori	a5,a5,8
+     b04:	c51c                	sw	a5,8(a0)
+     b06:	8082                	ret
+
+00000b08 <ADC_GetResetCalibrationStatus>:
+     b08:	4508                	lw	a0,8(a0)
+     b0a:	810d                	srli	a0,a0,0x3
+     b0c:	8905                	andi	a0,a0,1
+     b0e:	8082                	ret
+
+00000b10 <ADC_StartCalibration>:
+     b10:	451c                	lw	a5,8(a0)
+     b12:	0047e793          	ori	a5,a5,4
+     b16:	c51c                	sw	a5,8(a0)
+     b18:	8082                	ret
+
+00000b1a <ADC_GetCalibrationStatus>:
+     b1a:	4508                	lw	a0,8(a0)
+     b1c:	8109                	srli	a0,a0,0x2
+     b1e:	8905                	andi	a0,a0,1
+     b20:	8082                	ret
+
+00000b22 <ADC_SoftwareStartConvCmd>:
+     b22:	451c                	lw	a5,8(a0)
+     b24:	c591                	beqz	a1,b30 <ADC_SoftwareStartConvCmd+0xe>
+     b26:	00500737          	lui	a4,0x500
+     b2a:	8fd9                	or	a5,a5,a4
+     b2c:	c51c                	sw	a5,8(a0)
+     b2e:	8082                	ret
+     b30:	ffb00737          	lui	a4,0xffb00
+     b34:	177d                	addi	a4,a4,-1
+     b36:	8ff9                	and	a5,a5,a4
+     b38:	bfd5                	j	b2c <ADC_SoftwareStartConvCmd+0xa>
+
+00000b3a <ADC_RegularChannelConfig>:
+     b3a:	47a5                	li	a5,9
+     b3c:	04b7f863          	bgeu	a5,a1,b8c <ADC_RegularChannelConfig+0x52>
+     b40:	ff658713          	addi	a4,a1,-10
+     b44:	00171793          	slli	a5,a4,0x1
+     b48:	00c52283          	lw	t0,12(a0)
+     b4c:	97ba                	add	a5,a5,a4
+     b4e:	431d                	li	t1,7
+     b50:	00f31333          	sll	t1,t1,a5
+     b54:	fff34313          	not	t1,t1
+     b58:	00537333          	and	t1,t1,t0
+     b5c:	00f697b3          	sll	a5,a3,a5
+     b60:	0067e7b3          	or	a5,a5,t1
+     b64:	c55c                	sw	a5,12(a0)
+     b66:	4799                	li	a5,6
+     b68:	04c7e363          	bltu	a5,a2,bae <ADC_RegularChannelConfig+0x74>
+     b6c:	167d                	addi	a2,a2,-1
+     b6e:	00261793          	slli	a5,a2,0x2
+     b72:	963e                	add	a2,a2,a5
+     b74:	5958                	lw	a4,52(a0)
+     b76:	47fd                	li	a5,31
+     b78:	00c797b3          	sll	a5,a5,a2
+     b7c:	fff7c793          	not	a5,a5
+     b80:	8ff9                	and	a5,a5,a4
+     b82:	00c595b3          	sll	a1,a1,a2
+     b86:	8ddd                	or	a1,a1,a5
+     b88:	d94c                	sw	a1,52(a0)
+     b8a:	8082                	ret
+     b8c:	00159793          	slli	a5,a1,0x1
+     b90:	01052303          	lw	t1,16(a0)
+     b94:	97ae                	add	a5,a5,a1
+     b96:	471d                	li	a4,7
+     b98:	00f71733          	sll	a4,a4,a5
+     b9c:	fff74713          	not	a4,a4
+     ba0:	00677733          	and	a4,a4,t1
+     ba4:	00f697b3          	sll	a5,a3,a5
+     ba8:	8f5d                	or	a4,a4,a5
+     baa:	c918                	sw	a4,16(a0)
+     bac:	bf6d                	j	b66 <ADC_RegularChannelConfig+0x2c>
+     bae:	47b1                	li	a5,12
+     bb0:	02c7e263          	bltu	a5,a2,bd4 <ADC_RegularChannelConfig+0x9a>
+     bb4:	1665                	addi	a2,a2,-7
+     bb6:	00261793          	slli	a5,a2,0x2
+     bba:	963e                	add	a2,a2,a5
+     bbc:	5918                	lw	a4,48(a0)
+     bbe:	47fd                	li	a5,31
+     bc0:	00c797b3          	sll	a5,a5,a2
+     bc4:	fff7c793          	not	a5,a5
+     bc8:	8ff9                	and	a5,a5,a4
+     bca:	00c595b3          	sll	a1,a1,a2
+     bce:	8ddd                	or	a1,a1,a5
+     bd0:	d90c                	sw	a1,48(a0)
+     bd2:	8082                	ret
+     bd4:	164d                	addi	a2,a2,-13
+     bd6:	00261713          	slli	a4,a2,0x2
+     bda:	5554                	lw	a3,44(a0)
+     bdc:	963a                	add	a2,a2,a4
+     bde:	47fd                	li	a5,31
+     be0:	00c797b3          	sll	a5,a5,a2
+     be4:	fff7c793          	not	a5,a5
+     be8:	8ff5                	and	a5,a5,a3
+     bea:	00c595b3          	sll	a1,a1,a2
+     bee:	8ddd                	or	a1,a1,a5
+     bf0:	d54c                	sw	a1,44(a0)
+     bf2:	8082                	ret
+
+00000bf4 <ADC_GetConversionValue>:
+     bf4:	4568                	lw	a0,76(a0)
+     bf6:	0542                	slli	a0,a0,0x10
+     bf8:	8141                	srli	a0,a0,0x10
+     bfa:	8082                	ret
+
+00000bfc <ADC_GetFlagStatus>:
+     bfc:	4108                	lw	a0,0(a0)
+     bfe:	8d6d                	and	a0,a0,a1
+     c00:	00a03533          	snez	a0,a0
+     c04:	8082                	ret
+
+00000c06 <DBGMCU_GetCHIPID>:
+     c06:	1ffff7b7          	lui	a5,0x1ffff
+     c0a:	7c47a503          	lw	a0,1988(a5) # 1ffff7c4 <_data_lma+0x1fffdd90>
+     c0e:	8082                	ret
+
+00000c10 <GPIO_Init>:
+     c10:	4594                	lw	a3,8(a1)
+     c12:	0106f793          	andi	a5,a3,16
+     c16:	00f6f293          	andi	t0,a3,15
+     c1a:	c781                	beqz	a5,c22 <GPIO_Init+0x12>
+     c1c:	41dc                	lw	a5,4(a1)
+     c1e:	00f2e2b3          	or	t0,t0,a5
+     c22:	0005d383          	lhu	t2,0(a1)
+     c26:	0ff3f793          	andi	a5,t2,255
+     c2a:	c3a5                	beqz	a5,c8a <GPIO_Init+0x7a>
+     c2c:	00052303          	lw	t1,0(a0)
+     c30:	1161                	addi	sp,sp,-8
+     c32:	c222                	sw	s0,4(sp)
+     c34:	c026                	sw	s1,0(sp)
+     c36:	4781                	li	a5,0
+     c38:	02800413          	li	s0,40
+     c3c:	04800493          	li	s1,72
+     c40:	4705                	li	a4,1
+     c42:	00f71633          	sll	a2,a4,a5
+     c46:	00c3f733          	and	a4,t2,a2
+     c4a:	02e61263          	bne	a2,a4,c6e <GPIO_Init+0x5e>
+     c4e:	00279593          	slli	a1,a5,0x2
+     c52:	473d                	li	a4,15
+     c54:	00b71733          	sll	a4,a4,a1
+     c58:	fff74713          	not	a4,a4
+     c5c:	00677333          	and	t1,a4,t1
+     c60:	00b295b3          	sll	a1,t0,a1
+     c64:	0065e333          	or	t1,a1,t1
+     c68:	00869d63          	bne	a3,s0,c82 <GPIO_Init+0x72>
+     c6c:	c950                	sw	a2,20(a0)
+     c6e:	0785                	addi	a5,a5,1
+     c70:	4721                	li	a4,8
+     c72:	fce797e3          	bne	a5,a4,c40 <GPIO_Init+0x30>
+     c76:	4412                	lw	s0,4(sp)
+     c78:	00652023          	sw	t1,0(a0)
+     c7c:	4482                	lw	s1,0(sp)
+     c7e:	0121                	addi	sp,sp,8
+     c80:	8082                	ret
+     c82:	fe9696e3          	bne	a3,s1,c6e <GPIO_Init+0x5e>
+     c86:	c910                	sw	a2,16(a0)
+     c88:	b7dd                	j	c6e <GPIO_Init+0x5e>
+     c8a:	8082                	ret
+
+00000c8c <GPIO_ReadInputDataBit>:
+     c8c:	4508                	lw	a0,8(a0)
+     c8e:	8d6d                	and	a0,a0,a1
+     c90:	00a03533          	snez	a0,a0
+     c94:	8082                	ret
+
+00000c96 <GPIO_WriteBit>:
+     c96:	c219                	beqz	a2,c9c <GPIO_WriteBit+0x6>
+     c98:	c90c                	sw	a1,16(a0)
+     c9a:	8082                	ret
+     c9c:	c94c                	sw	a1,20(a0)
+     c9e:	8082                	ret
+
+00000ca0 <GPIO_PinRemapConfig>:
+     ca0:	40010337          	lui	t1,0x40010
+     ca4:	00432703          	lw	a4,4(t1) # 40010004 <__global_pointer$+0x2000f7c4>
+     ca8:	00351793          	slli	a5,a0,0x3
+     cac:	0207d063          	bgez	a5,ccc <GPIO_PinRemapConfig+0x2c>
+     cb0:	ffc007b7          	lui	a5,0xffc00
+     cb4:	17f5                	addi	a5,a5,-3
+     cb6:	8ff9                	and	a5,a5,a4
+     cb8:	07000737          	lui	a4,0x7000
+     cbc:	8fd9                	or	a5,a5,a4
+     cbe:	cdd9                	beqz	a1,d5c <GPIO_PinRemapConfig+0xbc>
+     cc0:	f0000737          	lui	a4,0xf0000
+     cc4:	177d                	addi	a4,a4,-1
+     cc6:	8d79                	and	a0,a0,a4
+     cc8:	8fc9                	or	a5,a5,a0
+     cca:	a849                	j	d5c <GPIO_PinRemapConfig+0xbc>
+     ccc:	00055d63          	bgez	a0,ce6 <GPIO_PinRemapConfig+0x46>
+     cd0:	ffe007b7          	lui	a5,0xffe00
+     cd4:	17ed                	addi	a5,a5,-5
+     cd6:	8ff9                	and	a5,a5,a4
+     cd8:	07000737          	lui	a4,0x7000
+     cdc:	8fd9                	or	a5,a5,a4
+     cde:	cdbd                	beqz	a1,d5c <GPIO_PinRemapConfig+0xbc>
+     ce0:	0506                	slli	a0,a0,0x1
+     ce2:	8105                	srli	a0,a0,0x1
+     ce4:	b7d5                	j	cc8 <GPIO_PinRemapConfig+0x28>
+     ce6:	003007b7          	lui	a5,0x300
+     cea:	01051693          	slli	a3,a0,0x10
+     cee:	00f57633          	and	a2,a0,a5
+     cf2:	82c1                	srli	a3,a3,0x10
+     cf4:	02f61363          	bne	a2,a5,d1a <GPIO_PinRemapConfig+0x7a>
+     cf8:	f9000637          	lui	a2,0xf9000
+     cfc:	167d                	addi	a2,a2,-1
+     cfe:	00c777b3          	and	a5,a4,a2
+     d02:	00432703          	lw	a4,4(t1)
+     d06:	8e79                	and	a2,a2,a4
+     d08:	00c32223          	sw	a2,4(t1)
+     d0c:	c9a1                	beqz	a1,d5c <GPIO_PinRemapConfig+0xbc>
+     d0e:	8155                	srli	a0,a0,0x15
+     d10:	00451713          	slli	a4,a0,0x4
+     d14:	00e69533          	sll	a0,a3,a4
+     d18:	bf45                	j	cc8 <GPIO_PinRemapConfig+0x28>
+     d1a:	00b51793          	slli	a5,a0,0xb
+     d1e:	0207d463          	bgez	a5,d46 <GPIO_PinRemapConfig+0xa6>
+     d22:	01055793          	srli	a5,a0,0x10
+     d26:	00f7f613          	andi	a2,a5,15
+     d2a:	478d                	li	a5,3
+     d2c:	00c797b3          	sll	a5,a5,a2
+     d30:	fff7c793          	not	a5,a5
+     d34:	8ff9                	and	a5,a5,a4
+     d36:	07000737          	lui	a4,0x7000
+     d3a:	8fd9                	or	a5,a5,a4
+     d3c:	c185                	beqz	a1,d5c <GPIO_PinRemapConfig+0xbc>
+     d3e:	01555713          	srli	a4,a0,0x15
+     d42:	0712                	slli	a4,a4,0x4
+     d44:	bfc1                	j	d14 <GPIO_PinRemapConfig+0x74>
+     d46:	8155                	srli	a0,a0,0x15
+     d48:	0512                	slli	a0,a0,0x4
+     d4a:	00a69533          	sll	a0,a3,a0
+     d4e:	fff54793          	not	a5,a0
+     d52:	8ff9                	and	a5,a5,a4
+     d54:	07000737          	lui	a4,0x7000
+     d58:	8fd9                	or	a5,a5,a4
+     d5a:	f5bd                	bnez	a1,cc8 <GPIO_PinRemapConfig+0x28>
+     d5c:	40010737          	lui	a4,0x40010
+     d60:	c35c                	sw	a5,4(a4)
+     d62:	8082                	ret
+
+00000d64 <NVIC_PriorityGroupConfig>:
+     d64:	80a1a623          	sw	a0,-2036(gp) # 2000004c <NVIC_Priority_Group>
+     d68:	8082                	ret
+
+00000d6a <NVIC_Init>:
+     d6a:	80c1a683          	lw	a3,-2036(gp) # 2000004c <NVIC_Priority_Group>
+     d6e:	4785                	li	a5,1
+     d70:	2118                	lbu	a4,0(a0)
+     d72:	02f69063          	bne	a3,a5,d92 <NVIC_Init+0x28>
+     d76:	311c                	lbu	a5,1(a0)
+     d78:	02d79c63          	bne	a5,a3,db0 <NVIC_Init+0x46>
+     d7c:	213c                	lbu	a5,2(a0)
+     d7e:	079a                	slli	a5,a5,0x6
+     d80:	f807e793          	ori	a5,a5,-128
+     d84:	e000e6b7          	lui	a3,0xe000e
+     d88:	0ff7f793          	andi	a5,a5,255
+     d8c:	96ba                	add	a3,a3,a4
+     d8e:	40f68023          	sb	a5,1024(a3) # e000e400 <__global_pointer$+0xc000dbc0>
+     d92:	4685                	li	a3,1
+     d94:	00575793          	srli	a5,a4,0x5
+     d98:	00e69733          	sll	a4,a3,a4
+     d9c:	4154                	lw	a3,4(a0)
+     d9e:	ce89                	beqz	a3,db8 <NVIC_Init+0x4e>
+     da0:	04078793          	addi	a5,a5,64 # 300040 <_data_lma+0x2fe60c>
+     da4:	078a                	slli	a5,a5,0x2
+     da6:	e000e6b7          	lui	a3,0xe000e
+     daa:	97b6                	add	a5,a5,a3
+     dac:	c398                	sw	a4,0(a5)
+     dae:	8082                	ret
+     db0:	f3ed                	bnez	a5,d92 <NVIC_Init+0x28>
+     db2:	213c                	lbu	a5,2(a0)
+     db4:	079a                	slli	a5,a5,0x6
+     db6:	b7f9                	j	d84 <NVIC_Init+0x1a>
+     db8:	06078793          	addi	a5,a5,96
+     dbc:	e000e6b7          	lui	a3,0xe000e
+     dc0:	078a                	slli	a5,a5,0x2
+     dc2:	97b6                	add	a5,a5,a3
+     dc4:	c398                	sw	a4,0(a5)
+     dc6:	0000100f          	fence.i
+     dca:	8082                	ret
+
+00000dcc <RCC_AdjustHSICalibrationValue>:
+     dcc:	40021737          	lui	a4,0x40021
+     dd0:	431c                	lw	a5,0(a4)
+     dd2:	050e                	slli	a0,a0,0x3
+     dd4:	f077f793          	andi	a5,a5,-249
+     dd8:	8d5d                	or	a0,a0,a5
+     dda:	c308                	sw	a0,0(a4)
+     ddc:	8082                	ret
+
+00000dde <RCC_ADCCLKConfig>:
+     dde:	400216b7          	lui	a3,0x40021
+     de2:	42dc                	lw	a5,4(a3)
+     de4:	7741                	lui	a4,0xffff0
+     de6:	7ff70713          	addi	a4,a4,2047 # ffff07ff <__global_pointer$+0xdffeffbf>
+     dea:	8ff9                	and	a5,a5,a4
+     dec:	8d5d                	or	a0,a0,a5
+     dee:	c2c8                	sw	a0,4(a3)
+     df0:	8082                	ret
+
+00000df2 <RCC_GetClocksFreq>:
+     df2:	aaeff2ef          	jal	t0,a0 <__riscv_save_0>
+     df6:	40021737          	lui	a4,0x40021
+     dfa:	435c                	lw	a5,4(a4)
+     dfc:	4691                	li	a3,4
+     dfe:	842a                	mv	s0,a0
+     e00:	8bb1                	andi	a5,a5,12
+     e02:	00d78563          	beq	a5,a3,e0c <RCC_GetClocksFreq+0x1a>
+     e06:	46a1                	li	a3,8
+     e08:	08d78063          	beq	a5,a3,e88 <RCC_GetClocksFreq+0x96>
+     e0c:	016e37b7          	lui	a5,0x16e3
+     e10:	60078793          	addi	a5,a5,1536 # 16e3600 <_data_lma+0x16e1bcc>
+     e14:	c01c                	sw	a5,0(s0)
+     e16:	400216b7          	lui	a3,0x40021
+     e1a:	42dc                	lw	a5,4(a3)
+     e1c:	8391                	srli	a5,a5,0x4
+     e1e:	00f7f713          	andi	a4,a5,15
+     e22:	200007b7          	lui	a5,0x20000
+     e26:	02c78793          	addi	a5,a5,44 # 2000002c <APBAHBPrescTable>
+     e2a:	97ba                	add	a5,a5,a4
+     e2c:	238c                	lbu	a1,0(a5)
+     e2e:	42dc                	lw	a5,4(a3)
+     e30:	4018                	lw	a4,0(s0)
+     e32:	0ff5f593          	andi	a1,a1,255
+     e36:	0807f793          	andi	a5,a5,128
+     e3a:	00b75533          	srl	a0,a4,a1
+     e3e:	e781                	bnez	a5,e46 <RCC_GetClocksFreq+0x54>
+     e40:	853a                	mv	a0,a4
+     e42:	a92ff0ef          	jal	ra,d4 <__udivsi3>
+     e46:	c048                	sw	a0,4(s0)
+     e48:	c408                	sw	a0,8(s0)
+     e4a:	c448                	sw	a0,12(s0)
+     e4c:	400217b7          	lui	a5,0x40021
+     e50:	43dc                	lw	a5,4(a5)
+     e52:	468d                	li	a3,3
+     e54:	83ad                	srli	a5,a5,0xb
+     e56:	8bfd                	andi	a5,a5,31
+     e58:	0037d713          	srli	a4,a5,0x3
+     e5c:	078a                	slli	a5,a5,0x2
+     e5e:	8bf1                	andi	a5,a5,28
+     e60:	8fd9                	or	a5,a5,a4
+     e62:	0137f613          	andi	a2,a5,19
+     e66:	0037f713          	andi	a4,a5,3
+     e6a:	00c6f463          	bgeu	a3,a2,e72 <RCC_GetClocksFreq+0x80>
+     e6e:	ff478713          	addi	a4,a5,-12 # 40020ff4 <__global_pointer$+0x200207b4>
+     e72:	200007b7          	lui	a5,0x20000
+     e76:	01878793          	addi	a5,a5,24 # 20000018 <ADCPrescTable>
+     e7a:	97ba                	add	a5,a5,a4
+     e7c:	238c                	lbu	a1,0(a5)
+     e7e:	a56ff0ef          	jal	ra,d4 <__udivsi3>
+     e82:	c808                	sw	a0,16(s0)
+     e84:	a26ff06f          	j	aa <__riscv_restore_0>
+     e88:	435c                	lw	a5,4(a4)
+     e8a:	02dc77b7          	lui	a5,0x2dc7
+     e8e:	c0078793          	addi	a5,a5,-1024 # 2dc6c00 <_data_lma+0x2dc51cc>
+     e92:	b749                	j	e14 <RCC_GetClocksFreq+0x22>
+
+00000e94 <RCC_APB2PeriphClockCmd>:
+     e94:	c599                	beqz	a1,ea2 <RCC_APB2PeriphClockCmd+0xe>
+     e96:	40021737          	lui	a4,0x40021
+     e9a:	4f1c                	lw	a5,24(a4)
+     e9c:	8d5d                	or	a0,a0,a5
+     e9e:	cf08                	sw	a0,24(a4)
+     ea0:	8082                	ret
+     ea2:	400217b7          	lui	a5,0x40021
+     ea6:	4f98                	lw	a4,24(a5)
+     ea8:	fff54513          	not	a0,a0
+     eac:	8d79                	and	a0,a0,a4
+     eae:	cf88                	sw	a0,24(a5)
+     eb0:	8082                	ret
+
+00000eb2 <RCC_APB1PeriphClockCmd>:
+     eb2:	c599                	beqz	a1,ec0 <RCC_APB1PeriphClockCmd+0xe>
+     eb4:	40021737          	lui	a4,0x40021
+     eb8:	4f5c                	lw	a5,28(a4)
+     eba:	8d5d                	or	a0,a0,a5
+     ebc:	cf48                	sw	a0,28(a4)
+     ebe:	8082                	ret
+     ec0:	400217b7          	lui	a5,0x40021
+     ec4:	4fd8                	lw	a4,28(a5)
+     ec6:	fff54513          	not	a0,a0
+     eca:	8d79                	and	a0,a0,a4
+     ecc:	cfc8                	sw	a0,28(a5)
+     ece:	8082                	ret
+
+00000ed0 <RCC_APB2PeriphResetCmd>:
+     ed0:	c599                	beqz	a1,ede <RCC_APB2PeriphResetCmd+0xe>
+     ed2:	40021737          	lui	a4,0x40021
+     ed6:	475c                	lw	a5,12(a4)
+     ed8:	8d5d                	or	a0,a0,a5
+     eda:	c748                	sw	a0,12(a4)
+     edc:	8082                	ret
+     ede:	400217b7          	lui	a5,0x40021
+     ee2:	47d8                	lw	a4,12(a5)
+     ee4:	fff54513          	not	a0,a0
+     ee8:	8d79                	and	a0,a0,a4
+     eea:	c7c8                	sw	a0,12(a5)
+     eec:	8082                	ret
+
+00000eee <TIM_TimeBaseInit>:
+     eee:	211e                	lhu	a5,0(a0)
+     ef0:	40013737          	lui	a4,0x40013
+     ef4:	c0070713          	addi	a4,a4,-1024 # 40012c00 <__global_pointer$+0x200123c0>
+     ef8:	07c2                	slli	a5,a5,0x10
+     efa:	83c1                	srli	a5,a5,0x10
+     efc:	00e50663          	beq	a0,a4,f08 <TIM_TimeBaseInit+0x1a>
+     f00:	40000737          	lui	a4,0x40000
+     f04:	00e51663          	bne	a0,a4,f10 <TIM_TimeBaseInit+0x22>
+     f08:	21ba                	lhu	a4,2(a1)
+     f0a:	f8f7f793          	andi	a5,a5,-113
+     f0e:	8fd9                	or	a5,a5,a4
+     f10:	21fa                	lhu	a4,6(a1)
+     f12:	cff7f793          	andi	a5,a5,-769
+     f16:	07c2                	slli	a5,a5,0x10
+     f18:	83c1                	srli	a5,a5,0x10
+     f1a:	8fd9                	or	a5,a5,a4
+     f1c:	a11e                	sh	a5,0(a0)
+     f1e:	21de                	lhu	a5,4(a1)
+     f20:	b55e                	sh	a5,44(a0)
+     f22:	219e                	lhu	a5,0(a1)
+     f24:	b51e                	sh	a5,40(a0)
+     f26:	400137b7          	lui	a5,0x40013
+     f2a:	c0078793          	addi	a5,a5,-1024 # 40012c00 <__global_pointer$+0x200123c0>
+     f2e:	00f51463          	bne	a0,a5,f36 <TIM_TimeBaseInit+0x48>
+     f32:	259c                	lbu	a5,8(a1)
+     f34:	b91e                	sh	a5,48(a0)
+     f36:	4785                	li	a5,1
+     f38:	a95e                	sh	a5,20(a0)
+     f3a:	8082                	ret
+
+00000f3c <TIM_OC1Init>:
+     f3c:	311e                	lhu	a5,32(a0)
+     f3e:	2192                	lhu	a2,0(a1)
+     f40:	0025d303          	lhu	t1,2(a1)
+     f44:	07c2                	slli	a5,a5,0x10
+     f46:	83c1                	srli	a5,a5,0x10
+     f48:	9bf9                	andi	a5,a5,-2
+     f4a:	07c2                	slli	a5,a5,0x10
+     f4c:	83c1                	srli	a5,a5,0x10
+     f4e:	b11e                	sh	a5,32(a0)
+     f50:	311e                	lhu	a5,32(a0)
+     f52:	2156                	lhu	a3,4(a0)
+     f54:	2d1a                	lhu	a4,24(a0)
+     f56:	07c2                	slli	a5,a5,0x10
+     f58:	83c1                	srli	a5,a5,0x10
+     f5a:	0742                	slli	a4,a4,0x10
+     f5c:	8341                	srli	a4,a4,0x10
+     f5e:	f8c77713          	andi	a4,a4,-116
+     f62:	8f51                	or	a4,a4,a2
+     f64:	2592                	lhu	a2,8(a1)
+     f66:	9bf5                	andi	a5,a5,-3
+     f68:	06c2                	slli	a3,a3,0x10
+     f6a:	00666633          	or	a2,a2,t1
+     f6e:	8fd1                	or	a5,a5,a2
+     f70:	40013637          	lui	a2,0x40013
+     f74:	c0060613          	addi	a2,a2,-1024 # 40012c00 <__global_pointer$+0x200123c0>
+     f78:	82c1                	srli	a3,a3,0x10
+     f7a:	02c51063          	bne	a0,a2,f9a <TIM_OC1Init+0x5e>
+     f7e:	25b2                	lhu	a2,10(a1)
+     f80:	9bdd                	andi	a5,a5,-9
+     f82:	00e5d303          	lhu	t1,14(a1)
+     f86:	8fd1                	or	a5,a5,a2
+     f88:	21d2                	lhu	a2,4(a1)
+     f8a:	9bed                	andi	a5,a5,-5
+     f8c:	cff6f693          	andi	a3,a3,-769
+     f90:	8fd1                	or	a5,a5,a2
+     f92:	25d2                	lhu	a2,12(a1)
+     f94:	00666633          	or	a2,a2,t1
+     f98:	8ed1                	or	a3,a3,a2
+     f9a:	a156                	sh	a3,4(a0)
+     f9c:	ad1a                	sh	a4,24(a0)
+     f9e:	21fa                	lhu	a4,6(a1)
+     fa0:	d958                	sw	a4,52(a0)
+     fa2:	b11e                	sh	a5,32(a0)
+     fa4:	8082                	ret
+
+00000fa6 <TIM_OC2Init>:
+     fa6:	311e                	lhu	a5,32(a0)
+     fa8:	7765                	lui	a4,0xffff9
+     faa:	cff70713          	addi	a4,a4,-769 # ffff8cff <__global_pointer$+0xdfff84bf>
+     fae:	07c2                	slli	a5,a5,0x10
+     fb0:	83c1                	srli	a5,a5,0x10
+     fb2:	9bbd                	andi	a5,a5,-17
+     fb4:	07c2                	slli	a5,a5,0x10
+     fb6:	83c1                	srli	a5,a5,0x10
+     fb8:	b11e                	sh	a5,32(a0)
+     fba:	311e                	lhu	a5,32(a0)
+     fbc:	2156                	lhu	a3,4(a0)
+     fbe:	0085d303          	lhu	t1,8(a1)
+     fc2:	07c2                	slli	a5,a5,0x10
+     fc4:	01069613          	slli	a2,a3,0x10
+     fc8:	2d16                	lhu	a3,24(a0)
+     fca:	83c1                	srli	a5,a5,0x10
+     fcc:	fdf7f793          	andi	a5,a5,-33
+     fd0:	8f75                	and	a4,a4,a3
+     fd2:	2196                	lhu	a3,0(a1)
+     fd4:	8241                	srli	a2,a2,0x10
+     fd6:	06a2                	slli	a3,a3,0x8
+     fd8:	8f55                	or	a4,a4,a3
+     fda:	21b6                	lhu	a3,2(a1)
+     fdc:	0742                	slli	a4,a4,0x10
+     fde:	8341                	srli	a4,a4,0x10
+     fe0:	0066e6b3          	or	a3,a3,t1
+     fe4:	0692                	slli	a3,a3,0x4
+     fe6:	8fd5                	or	a5,a5,a3
+     fe8:	400136b7          	lui	a3,0x40013
+     fec:	07c2                	slli	a5,a5,0x10
+     fee:	c0068693          	addi	a3,a3,-1024 # 40012c00 <__global_pointer$+0x200123c0>
+     ff2:	83c1                	srli	a5,a5,0x10
+     ff4:	02d51e63          	bne	a0,a3,1030 <TIM_OC2Init+0x8a>
+     ff8:	25b6                	lhu	a3,10(a1)
+     ffa:	f7f7f793          	andi	a5,a5,-129
+     ffe:	00c5d303          	lhu	t1,12(a1)
+    1002:	0692                	slli	a3,a3,0x4
+    1004:	8fd5                	or	a5,a5,a3
+    1006:	21d6                	lhu	a3,4(a1)
+    1008:	07c2                	slli	a5,a5,0x10
+    100a:	83c1                	srli	a5,a5,0x10
+    100c:	0692                	slli	a3,a3,0x4
+    100e:	fbf7f793          	andi	a5,a5,-65
+    1012:	8fd5                	or	a5,a5,a3
+    1014:	76fd                	lui	a3,0xfffff
+    1016:	3ff68693          	addi	a3,a3,1023 # fffff3ff <__global_pointer$+0xdfffebbf>
+    101a:	8ef1                	and	a3,a3,a2
+    101c:	25f2                	lhu	a2,14(a1)
+    101e:	07c2                	slli	a5,a5,0x10
+    1020:	83c1                	srli	a5,a5,0x10
+    1022:	00666633          	or	a2,a2,t1
+    1026:	060a                	slli	a2,a2,0x2
+    1028:	8ed1                	or	a3,a3,a2
+    102a:	01069613          	slli	a2,a3,0x10
+    102e:	8241                	srli	a2,a2,0x10
+    1030:	a152                	sh	a2,4(a0)
+    1032:	ad1a                	sh	a4,24(a0)
+    1034:	21fa                	lhu	a4,6(a1)
+    1036:	dd18                	sw	a4,56(a0)
+    1038:	b11e                	sh	a5,32(a0)
+    103a:	8082                	ret
+
+0000103c <TIM_OC3Init>:
+    103c:	311e                	lhu	a5,32(a0)
+    103e:	2192                	lhu	a2,0(a1)
+    1040:	0085d303          	lhu	t1,8(a1)
+    1044:	07c2                	slli	a5,a5,0x10
+    1046:	83c1                	srli	a5,a5,0x10
+    1048:	eff7f793          	andi	a5,a5,-257
+    104c:	07c2                	slli	a5,a5,0x10
+    104e:	83c1                	srli	a5,a5,0x10
+    1050:	b11e                	sh	a5,32(a0)
+    1052:	311e                	lhu	a5,32(a0)
+    1054:	2156                	lhu	a3,4(a0)
+    1056:	2d5a                	lhu	a4,28(a0)
+    1058:	07c2                	slli	a5,a5,0x10
+    105a:	83c1                	srli	a5,a5,0x10
+    105c:	0742                	slli	a4,a4,0x10
+    105e:	8341                	srli	a4,a4,0x10
+    1060:	f8c77713          	andi	a4,a4,-116
+    1064:	8f51                	or	a4,a4,a2
+    1066:	21b2                	lhu	a2,2(a1)
+    1068:	dff7f793          	andi	a5,a5,-513
+    106c:	06c2                	slli	a3,a3,0x10
+    106e:	00666633          	or	a2,a2,t1
+    1072:	0622                	slli	a2,a2,0x8
+    1074:	8fd1                	or	a5,a5,a2
+    1076:	01079613          	slli	a2,a5,0x10
+    107a:	400137b7          	lui	a5,0x40013
+    107e:	c0078793          	addi	a5,a5,-1024 # 40012c00 <__global_pointer$+0x200123c0>
+    1082:	82c1                	srli	a3,a3,0x10
+    1084:	8241                	srli	a2,a2,0x10
+    1086:	02f51f63          	bne	a0,a5,10c4 <TIM_OC3Init+0x88>
+    108a:	77fd                	lui	a5,0xfffff
+    108c:	7ff78793          	addi	a5,a5,2047 # fffff7ff <__global_pointer$+0xdfffefbf>
+    1090:	8ff1                	and	a5,a5,a2
+    1092:	25b2                	lhu	a2,10(a1)
+    1094:	00c5d303          	lhu	t1,12(a1)
+    1098:	0622                	slli	a2,a2,0x8
+    109a:	8fd1                	or	a5,a5,a2
+    109c:	21d2                	lhu	a2,4(a1)
+    109e:	07c2                	slli	a5,a5,0x10
+    10a0:	83c1                	srli	a5,a5,0x10
+    10a2:	0622                	slli	a2,a2,0x8
+    10a4:	bff7f793          	andi	a5,a5,-1025
+    10a8:	8fd1                	or	a5,a5,a2
+    10aa:	01079613          	slli	a2,a5,0x10
+    10ae:	77f5                	lui	a5,0xffffd
+    10b0:	17fd                	addi	a5,a5,-1
+    10b2:	8efd                	and	a3,a3,a5
+    10b4:	25fe                	lhu	a5,14(a1)
+    10b6:	8241                	srli	a2,a2,0x10
+    10b8:	0067e7b3          	or	a5,a5,t1
+    10bc:	0792                	slli	a5,a5,0x4
+    10be:	8edd                	or	a3,a3,a5
+    10c0:	06c2                	slli	a3,a3,0x10
+    10c2:	82c1                	srli	a3,a3,0x10
+    10c4:	21fe                	lhu	a5,6(a1)
+    10c6:	a156                	sh	a3,4(a0)
+    10c8:	ad5a                	sh	a4,28(a0)
+    10ca:	dd5c                	sw	a5,60(a0)
+    10cc:	b112                	sh	a2,32(a0)
+    10ce:	8082                	ret
+
+000010d0 <TIM_OC4Init>:
+    10d0:	311a                	lhu	a4,32(a0)
+    10d2:	77fd                	lui	a5,0xfffff
+    10d4:	17fd                	addi	a5,a5,-1
+    10d6:	8ff9                	and	a5,a5,a4
+    10d8:	b11e                	sh	a5,32(a0)
+    10da:	02055303          	lhu	t1,32(a0)
+    10de:	215a                	lhu	a4,4(a0)
+    10e0:	2d5e                	lhu	a5,28(a0)
+    10e2:	76e5                	lui	a3,0xffff9
+    10e4:	cff68693          	addi	a3,a3,-769 # ffff8cff <__global_pointer$+0xdfff84bf>
+    10e8:	8efd                	and	a3,a3,a5
+    10ea:	219e                	lhu	a5,0(a1)
+    10ec:	01071613          	slli	a2,a4,0x10
+    10f0:	21ba                	lhu	a4,2(a1)
+    10f2:	07a2                	slli	a5,a5,0x8
+    10f4:	8edd                	or	a3,a3,a5
+    10f6:	77f9                	lui	a5,0xffffe
+    10f8:	17fd                	addi	a5,a5,-1
+    10fa:	0067f7b3          	and	a5,a5,t1
+    10fe:	0085d303          	lhu	t1,8(a1)
+    1102:	06c2                	slli	a3,a3,0x10
+    1104:	8241                	srli	a2,a2,0x10
+    1106:	00676733          	or	a4,a4,t1
+    110a:	0732                	slli	a4,a4,0xc
+    110c:	8fd9                	or	a5,a5,a4
+    110e:	40013737          	lui	a4,0x40013
+    1112:	07c2                	slli	a5,a5,0x10
+    1114:	c0070713          	addi	a4,a4,-1024 # 40012c00 <__global_pointer$+0x200123c0>
+    1118:	82c1                	srli	a3,a3,0x10
+    111a:	83c1                	srli	a5,a5,0x10
+    111c:	00e51b63          	bne	a0,a4,1132 <TIM_OC4Init+0x62>
+    1120:	7771                	lui	a4,0xffffc
+    1122:	177d                	addi	a4,a4,-1
+    1124:	8f71                	and	a4,a4,a2
+    1126:	25d2                	lhu	a2,12(a1)
+    1128:	061a                	slli	a2,a2,0x6
+    112a:	8f51                	or	a4,a4,a2
+    112c:	01071613          	slli	a2,a4,0x10
+    1130:	8241                	srli	a2,a2,0x10
+    1132:	21fa                	lhu	a4,6(a1)
+    1134:	a152                	sh	a2,4(a0)
+    1136:	ad56                	sh	a3,28(a0)
+    1138:	c138                	sw	a4,64(a0)
+    113a:	b11e                	sh	a5,32(a0)
+    113c:	8082                	ret
+
+0000113e <TIM_Cmd>:
+    113e:	211e                	lhu	a5,0(a0)
+    1140:	c589                	beqz	a1,114a <TIM_Cmd+0xc>
+    1142:	0017e793          	ori	a5,a5,1
+    1146:	a11e                	sh	a5,0(a0)
+    1148:	8082                	ret
+    114a:	07c2                	slli	a5,a5,0x10
+    114c:	83c1                	srli	a5,a5,0x10
+    114e:	9bf9                	andi	a5,a5,-2
+    1150:	07c2                	slli	a5,a5,0x10
+    1152:	83c1                	srli	a5,a5,0x10
+    1154:	bfcd                	j	1146 <TIM_Cmd+0x8>
+
+00001156 <TIM_CtrlPWMOutputs>:
+    1156:	04455783          	lhu	a5,68(a0)
+    115a:	c591                	beqz	a1,1166 <TIM_CtrlPWMOutputs+0x10>
+    115c:	6721                	lui	a4,0x8
+    115e:	8fd9                	or	a5,a5,a4
+    1160:	04f51223          	sh	a5,68(a0)
+    1164:	8082                	ret
+    1166:	07c6                	slli	a5,a5,0x11
+    1168:	83c5                	srli	a5,a5,0x11
+    116a:	bfdd                	j	1160 <TIM_CtrlPWMOutputs+0xa>
+
+0000116c <TIM_ITConfig>:
+    116c:	255e                	lhu	a5,12(a0)
+    116e:	c601                	beqz	a2,1176 <TIM_ITConfig+0xa>
+    1170:	8ddd                	or	a1,a1,a5
+    1172:	a54e                	sh	a1,12(a0)
+    1174:	8082                	ret
+    1176:	fff5c593          	not	a1,a1
+    117a:	8dfd                	and	a1,a1,a5
+    117c:	bfdd                	j	1172 <TIM_ITConfig+0x6>
+
+0000117e <TIM_ARRPreloadConfig>:
+    117e:	211e                	lhu	a5,0(a0)
+    1180:	c589                	beqz	a1,118a <TIM_ARRPreloadConfig+0xc>
+    1182:	0807e793          	ori	a5,a5,128
+    1186:	a11e                	sh	a5,0(a0)
+    1188:	8082                	ret
+    118a:	07c2                	slli	a5,a5,0x10
+    118c:	83c1                	srli	a5,a5,0x10
+    118e:	f7f7f793          	andi	a5,a5,-129
+    1192:	07c2                	slli	a5,a5,0x10
+    1194:	83c1                	srli	a5,a5,0x10
+    1196:	bfc5                	j	1186 <TIM_ARRPreloadConfig+0x8>
+
+00001198 <TIM_SelectCOM>:
+    1198:	215e                	lhu	a5,4(a0)
+    119a:	c589                	beqz	a1,11a4 <TIM_SelectCOM+0xc>
+    119c:	0047e793          	ori	a5,a5,4
+    11a0:	a15e                	sh	a5,4(a0)
+    11a2:	8082                	ret
+    11a4:	07c2                	slli	a5,a5,0x10
+    11a6:	83c1                	srli	a5,a5,0x10
+    11a8:	9bed                	andi	a5,a5,-5
+    11aa:	07c2                	slli	a5,a5,0x10
+    11ac:	83c1                	srli	a5,a5,0x10
+    11ae:	bfcd                	j	11a0 <TIM_SelectCOM+0x8>
+
+000011b0 <TIM_CCPreloadControl>:
+    11b0:	215e                	lhu	a5,4(a0)
+    11b2:	c589                	beqz	a1,11bc <TIM_CCPreloadControl+0xc>
+    11b4:	0017e793          	ori	a5,a5,1
+    11b8:	a15e                	sh	a5,4(a0)
+    11ba:	8082                	ret
+    11bc:	07c2                	slli	a5,a5,0x10
+    11be:	83c1                	srli	a5,a5,0x10
+    11c0:	9bf9                	andi	a5,a5,-2
+    11c2:	07c2                	slli	a5,a5,0x10
+    11c4:	83c1                	srli	a5,a5,0x10
+    11c6:	bfcd                	j	11b8 <TIM_CCPreloadControl+0x8>
+
+000011c8 <TIM_OC1PreloadConfig>:
+    11c8:	2d1e                	lhu	a5,24(a0)
+    11ca:	07c2                	slli	a5,a5,0x10
+    11cc:	83c1                	srli	a5,a5,0x10
+    11ce:	9bdd                	andi	a5,a5,-9
+    11d0:	8ddd                	or	a1,a1,a5
+    11d2:	ad0e                	sh	a1,24(a0)
+    11d4:	8082                	ret
+
+000011d6 <TIM_OC2PreloadConfig>:
+    11d6:	2d1a                	lhu	a4,24(a0)
+    11d8:	77fd                	lui	a5,0xfffff
+    11da:	7ff78793          	addi	a5,a5,2047 # fffff7ff <__global_pointer$+0xdfffefbf>
+    11de:	8ff9                	and	a5,a5,a4
+    11e0:	05a2                	slli	a1,a1,0x8
+    11e2:	8fcd                	or	a5,a5,a1
+    11e4:	07c2                	slli	a5,a5,0x10
+    11e6:	83c1                	srli	a5,a5,0x10
+    11e8:	ad1e                	sh	a5,24(a0)
+    11ea:	8082                	ret
+
+000011ec <TIM_OC3PreloadConfig>:
+    11ec:	2d5e                	lhu	a5,28(a0)
+    11ee:	07c2                	slli	a5,a5,0x10
+    11f0:	83c1                	srli	a5,a5,0x10
+    11f2:	9bdd                	andi	a5,a5,-9
+    11f4:	8ddd                	or	a1,a1,a5
+    11f6:	ad4e                	sh	a1,28(a0)
+    11f8:	8082                	ret
+
+000011fa <TIM_OC4PreloadConfig>:
+    11fa:	2d5a                	lhu	a4,28(a0)
+    11fc:	77fd                	lui	a5,0xfffff
+    11fe:	7ff78793          	addi	a5,a5,2047 # fffff7ff <__global_pointer$+0xdfffefbf>
+    1202:	8ff9                	and	a5,a5,a4
+    1204:	05a2                	slli	a1,a1,0x8
+    1206:	8fcd                	or	a5,a5,a1
+    1208:	07c2                	slli	a5,a5,0x10
+    120a:	83c1                	srli	a5,a5,0x10
+    120c:	ad5e                	sh	a5,28(a0)
+    120e:	8082                	ret
+
+00001210 <TIM_GetITStatus>:
+    1210:	291e                	lhu	a5,16(a0)
+    1212:	254a                	lhu	a0,12(a0)
+    1214:	8fed                	and	a5,a5,a1
+    1216:	0542                	slli	a0,a0,0x10
+    1218:	8141                	srli	a0,a0,0x10
+    121a:	c789                	beqz	a5,1224 <TIM_GetITStatus+0x14>
+    121c:	8d6d                	and	a0,a0,a1
+    121e:	00a03533          	snez	a0,a0
+    1222:	8082                	ret
+    1224:	4501                	li	a0,0
+    1226:	8082                	ret
+
+00001228 <TIM_ClearITPendingBit>:
+    1228:	fff5c593          	not	a1,a1
+    122c:	05c2                	slli	a1,a1,0x10
+    122e:	81c1                	srli	a1,a1,0x10
+    1230:	a90e                	sh	a1,16(a0)
+    1232:	8082                	ret
+
+00001234 <USART_Init>:
+    1234:	e6dfe2ef          	jal	t0,a0 <__riscv_save_0>
+    1238:	2916                	lhu	a3,16(a0)
+    123a:	77f5                	lui	a5,0xffffd
+    123c:	17fd                	addi	a5,a5,-1
+    123e:	8ff5                	and	a5,a5,a3
+    1240:	21f6                	lhu	a3,6(a1)
+    1242:	25da                	lhu	a4,12(a1)
+    1244:	1121                	addi	sp,sp,-24
+    1246:	8fd5                	or	a5,a5,a3
+    1248:	a91e                	sh	a5,16(a0)
+    124a:	2556                	lhu	a3,12(a0)
+    124c:	77fd                	lui	a5,0xfffff
+    124e:	9f378793          	addi	a5,a5,-1549 # ffffe9f3 <__global_pointer$+0xdfffe1b3>
+    1252:	8ff5                	and	a5,a5,a3
+    1254:	21d6                	lhu	a3,4(a1)
+    1256:	842a                	mv	s0,a0
+    1258:	c02e                	sw	a1,0(sp)
+    125a:	8fd5                	or	a5,a5,a3
+    125c:	2596                	lhu	a3,8(a1)
+    125e:	8fd5                	or	a5,a5,a3
+    1260:	25b6                	lhu	a3,10(a1)
+    1262:	8fd5                	or	a5,a5,a3
+    1264:	a55e                	sh	a5,12(a0)
+    1266:	295e                	lhu	a5,20(a0)
+    1268:	07c2                	slli	a5,a5,0x10
+    126a:	83c1                	srli	a5,a5,0x10
+    126c:	cff7f793          	andi	a5,a5,-769
+    1270:	8f5d                	or	a4,a4,a5
+    1272:	a95a                	sh	a4,20(a0)
+    1274:	0048                	addi	a0,sp,4
+    1276:	3eb5                	jal	df2 <RCC_GetClocksFreq>
+    1278:	400147b7          	lui	a5,0x40014
+    127c:	80078793          	addi	a5,a5,-2048 # 40013800 <__global_pointer$+0x20012fc0>
+    1280:	4582                	lw	a1,0(sp)
+    1282:	06f41263          	bne	s0,a5,12e6 <USART_Init+0xb2>
+    1286:	47c2                	lw	a5,16(sp)
+    1288:	245a                	lhu	a4,12(s0)
+    128a:	00179513          	slli	a0,a5,0x1
+    128e:	953e                	add	a0,a0,a5
+    1290:	0742                	slli	a4,a4,0x10
+    1292:	050e                	slli	a0,a0,0x3
+    1294:	8741                	srai	a4,a4,0x10
+    1296:	953e                	add	a0,a0,a5
+    1298:	418c                	lw	a1,0(a1)
+    129a:	04075863          	bgez	a4,12ea <USART_Init+0xb6>
+    129e:	0586                	slli	a1,a1,0x1
+    12a0:	e35fe0ef          	jal	ra,d4 <__udivsi3>
+    12a4:	06400593          	li	a1,100
+    12a8:	c02a                	sw	a0,0(sp)
+    12aa:	e2bfe0ef          	jal	ra,d4 <__udivsi3>
+    12ae:	4782                	lw	a5,0(sp)
+    12b0:	00451493          	slli	s1,a0,0x4
+    12b4:	06400593          	li	a1,100
+    12b8:	853e                	mv	a0,a5
+    12ba:	e47fe0ef          	jal	ra,100 <__umodsi3>
+    12be:	245e                	lhu	a5,12(s0)
+    12c0:	07c2                	slli	a5,a5,0x10
+    12c2:	87c1                	srai	a5,a5,0x10
+    12c4:	0207d563          	bgez	a5,12ee <USART_Init+0xba>
+    12c8:	050e                	slli	a0,a0,0x3
+    12ca:	06400593          	li	a1,100
+    12ce:	03250513          	addi	a0,a0,50
+    12d2:	e03fe0ef          	jal	ra,d4 <__udivsi3>
+    12d6:	891d                	andi	a0,a0,7
+    12d8:	8cc9                	or	s1,s1,a0
+    12da:	04c2                	slli	s1,s1,0x10
+    12dc:	80c1                	srli	s1,s1,0x10
+    12de:	a406                	sh	s1,8(s0)
+    12e0:	0161                	addi	sp,sp,24
+    12e2:	dc9fe06f          	j	aa <__riscv_restore_0>
+    12e6:	47b2                	lw	a5,12(sp)
+    12e8:	b745                	j	1288 <USART_Init+0x54>
+    12ea:	058a                	slli	a1,a1,0x2
+    12ec:	bf55                	j	12a0 <USART_Init+0x6c>
+    12ee:	0512                	slli	a0,a0,0x4
+    12f0:	06400593          	li	a1,100
+    12f4:	03250513          	addi	a0,a0,50
+    12f8:	dddfe0ef          	jal	ra,d4 <__udivsi3>
+    12fc:	893d                	andi	a0,a0,15
+    12fe:	bfe9                	j	12d8 <USART_Init+0xa4>
+
+00001300 <USART_Cmd>:
+    1300:	c591                	beqz	a1,130c <USART_Cmd+0xc>
+    1302:	255e                	lhu	a5,12(a0)
+    1304:	6709                	lui	a4,0x2
+    1306:	8fd9                	or	a5,a5,a4
+    1308:	a55e                	sh	a5,12(a0)
+    130a:	8082                	ret
+    130c:	255a                	lhu	a4,12(a0)
+    130e:	77f9                	lui	a5,0xffffe
+    1310:	17fd                	addi	a5,a5,-1
+    1312:	8ff9                	and	a5,a5,a4
+    1314:	bfd5                	j	1308 <USART_Cmd+0x8>
+
+00001316 <USART_SendData>:
+    1316:	1ff5f593          	andi	a1,a1,511
+    131a:	a14e                	sh	a1,4(a0)
+    131c:	8082                	ret
+
+0000131e <USART_GetFlagStatus>:
+    131e:	210a                	lhu	a0,0(a0)
+    1320:	8d6d                	and	a0,a0,a1
+    1322:	00a03533          	snez	a0,a0
+    1326:	8082                	ret
+
+00001328 <Delay_Init>:
+    1328:	d79fe2ef          	jal	t0,a0 <__riscv_save_0>
+    132c:	200007b7          	lui	a5,0x20000
+    1330:	0147a503          	lw	a0,20(a5) # 20000014 <SystemCoreClock>
+    1334:	007a15b7          	lui	a1,0x7a1
+    1338:	20058593          	addi	a1,a1,512 # 7a1200 <_data_lma+0x79f7cc>
+    133c:	d99fe0ef          	jal	ra,d4 <__udivsi3>
+    1340:	0ff57513          	andi	a0,a0,255
+    1344:	80a18923          	sb	a0,-2030(gp) # 20000052 <p_us>
+    1348:	00551793          	slli	a5,a0,0x5
+    134c:	8f89                	sub	a5,a5,a0
+    134e:	078a                	slli	a5,a5,0x2
+    1350:	953e                	add	a0,a0,a5
+    1352:	050e                	slli	a0,a0,0x3
+    1354:	80a19823          	sh	a0,-2032(gp) # 20000050 <p_ms>
+    1358:	d53fe06f          	j	aa <__riscv_restore_0>
+
+0000135c <Delay_Us>:
+    135c:	d45fe2ef          	jal	t0,a0 <__riscv_save_0>
+    1360:	e000f437          	lui	s0,0xe000f
+    1364:	405c                	lw	a5,4(s0)
+    1366:	85aa                	mv	a1,a0
+    1368:	9bf9                	andi	a5,a5,-2
+    136a:	c05c                	sw	a5,4(s0)
+    136c:	8121c503          	lbu	a0,-2030(gp) # 20000052 <p_us>
+    1370:	d45fe0ef          	jal	ra,b4 <__mulsi3>
+    1374:	c808                	sw	a0,16(s0)
+    1376:	00042423          	sw	zero,8(s0) # e000f008 <__global_pointer$+0xc000e7c8>
+    137a:	401c                	lw	a5,0(s0)
+    137c:	0017e793          	ori	a5,a5,1
+    1380:	c01c                	sw	a5,0(s0)
+    1382:	e000f7b7          	lui	a5,0xe000f
+    1386:	43d8                	lw	a4,4(a5)
+    1388:	8b05                	andi	a4,a4,1
+    138a:	df75                	beqz	a4,1386 <Delay_Us+0x2a>
+    138c:	4398                	lw	a4,0(a5)
+    138e:	9b79                	andi	a4,a4,-2
+    1390:	c398                	sw	a4,0(a5)
+    1392:	d19fe06f          	j	aa <__riscv_restore_0>
+
+00001396 <USART_Printf_Init>:
+    1396:	d0bfe2ef          	jal	t0,a0 <__riscv_save_0>
+    139a:	842a                	mv	s0,a0
+    139c:	6511                	lui	a0,0x4
+    139e:	1111                	addi	sp,sp,-28
+    13a0:	4585                	li	a1,1
+    13a2:	02050513          	addi	a0,a0,32 # 4020 <_data_lma+0x25ec>
+    13a6:	34fd                	jal	e94 <RCC_APB2PeriphClockCmd>
+    13a8:	02000793          	li	a5,32
+    13ac:	807c                	sh	a5,0(sp)
+    13ae:	40011537          	lui	a0,0x40011
+    13b2:	478d                	li	a5,3
+    13b4:	c23e                	sw	a5,4(sp)
+    13b6:	858a                	mv	a1,sp
+    13b8:	47e1                	li	a5,24
+    13ba:	40050513          	addi	a0,a0,1024 # 40011400 <__global_pointer$+0x20010bc0>
+    13be:	c43e                	sw	a5,8(sp)
+    13c0:	851ff0ef          	jal	ra,c10 <GPIO_Init>
+    13c4:	c622                	sw	s0,12(sp)
+    13c6:	40014437          	lui	s0,0x40014
+    13ca:	000807b7          	lui	a5,0x80
+    13ce:	006c                	addi	a1,sp,12
+    13d0:	80040513          	addi	a0,s0,-2048 # 40013800 <__global_pointer$+0x20012fc0>
+    13d4:	ca3e                	sw	a5,20(sp)
+    13d6:	c802                	sw	zero,16(sp)
+    13d8:	00011c23          	sh	zero,24(sp)
+    13dc:	3da1                	jal	1234 <USART_Init>
+    13de:	4585                	li	a1,1
+    13e0:	80040513          	addi	a0,s0,-2048
+    13e4:	3f31                	jal	1300 <USART_Cmd>
+    13e6:	0171                	addi	sp,sp,28
+    13e8:	cc3fe06f          	j	aa <__riscv_restore_0>
+
+000013ec <_write>:
+    13ec:	cb5fe2ef          	jal	t0,a0 <__riscv_save_0>
+    13f0:	1171                	addi	sp,sp,-4
+    13f2:	84ae                	mv	s1,a1
+    13f4:	4401                	li	s0,0
+    13f6:	02c45d63          	bge	s0,a2,1430 <_write+0x44>
+    13fa:	400147b7          	lui	a5,0x40014
+    13fe:	80078713          	addi	a4,a5,-2048 # 40013800 <__global_pointer$+0x20012fc0>
+    1402:	853a                	mv	a0,a4
+    1404:	04000593          	li	a1,64
+    1408:	c032                	sw	a2,0(sp)
+    140a:	3f11                	jal	131e <USART_GetFlagStatus>
+    140c:	400147b7          	lui	a5,0x40014
+    1410:	80078713          	addi	a4,a5,-2048 # 40013800 <__global_pointer$+0x20012fc0>
+    1414:	4602                	lw	a2,0(sp)
+    1416:	d575                	beqz	a0,1402 <_write+0x16>
+    1418:	00848733          	add	a4,s1,s0
+    141c:	00070583          	lb	a1,0(a4) # 2000 <_data_lma+0x5cc>
+    1420:	80078513          	addi	a0,a5,-2048
+    1424:	0405                	addi	s0,s0,1
+    1426:	05c2                	slli	a1,a1,0x10
+    1428:	81c1                	srli	a1,a1,0x10
+    142a:	35f5                	jal	1316 <USART_SendData>
+    142c:	4602                	lw	a2,0(sp)
+    142e:	b7e1                	j	13f6 <_write+0xa>
+    1430:	8532                	mv	a0,a2
+    1432:	0111                	addi	sp,sp,4
+    1434:	c77fe06f          	j	aa <__riscv_restore_0>
+
+00001438 <printchar>:
+    1438:	1141                	addi	sp,sp,-16
+    143a:	c606                	sw	ra,12(sp)
+    143c:	c02e                	sw	a1,0(sp)
+    143e:	cd0d                	beqz	a0,1478 <printchar+0x40>
+    1440:	4118                	lw	a4,0(a0)
+    1442:	87aa                	mv	a5,a0
+    1444:	c305                	beqz	a4,1464 <printchar+0x2c>
+    1446:	4158                	lw	a4,4(a0)
+    1448:	557d                	li	a0,-1
+    144a:	cb11                	beqz	a4,145e <printchar+0x26>
+    144c:	4685                	li	a3,1
+    144e:	00d71b63          	bne	a4,a3,1464 <printchar+0x2c>
+    1452:	4798                	lw	a4,8(a5)
+    1454:	00070023          	sb	zero,0(a4)
+    1458:	0007a223          	sw	zero,4(a5)
+    145c:	4505                	li	a0,1
+    145e:	40b2                	lw	ra,12(sp)
+    1460:	0141                	addi	sp,sp,16
+    1462:	8082                	ret
+    1464:	4798                	lw	a4,8(a5)
+    1466:	4682                	lw	a3,0(sp)
+    1468:	a314                	sb	a3,0(a4)
+    146a:	4798                	lw	a4,8(a5)
+    146c:	0705                	addi	a4,a4,1
+    146e:	c798                	sw	a4,8(a5)
+    1470:	43d8                	lw	a4,4(a5)
+    1472:	177d                	addi	a4,a4,-1
+    1474:	c3d8                	sw	a4,4(a5)
+    1476:	b7dd                	j	145c <printchar+0x24>
+    1478:	4605                	li	a2,1
+    147a:	858a                	mv	a1,sp
+    147c:	3f85                	jal	13ec <_write>
+    147e:	bff9                	j	145c <printchar+0x24>
+
+00001480 <prints>:
+    1480:	1101                	addi	sp,sp,-32
+    1482:	cc22                	sw	s0,24(sp)
+    1484:	c22e                	sw	a1,4(sp)
+    1486:	ce06                	sw	ra,28(sp)
+    1488:	ca26                	sw	s1,20(sp)
+    148a:	842a                	mv	s0,a0
+    148c:	4781                	li	a5,0
+    148e:	02000593          	li	a1,32
+    1492:	02064563          	bltz	a2,14bc <prints+0x3c>
+    1496:	4592                	lw	a1,4(sp)
+    1498:	95be                	add	a1,a1,a5
+    149a:	00058583          	lb	a1,0(a1)
+    149e:	e58d                	bnez	a1,14c8 <prints+0x48>
+    14a0:	02c7d863          	bge	a5,a2,14d0 <prints+0x50>
+    14a4:	02e7d463          	bge	a5,a4,14cc <prints+0x4c>
+    14a8:	8e19                	sub	a2,a2,a4
+    14aa:	02000513          	li	a0,32
+    14ae:	0026f593          	andi	a1,a3,2
+    14b2:	c02a                	sw	a0,0(sp)
+    14b4:	c589                	beqz	a1,14be <prints+0x3e>
+    14b6:	e701                	bnez	a4,14be <prints+0x3e>
+    14b8:	03000593          	li	a1,48
+    14bc:	c02e                	sw	a1,0(sp)
+    14be:	8a85                	andi	a3,a3,1
+    14c0:	4481                	li	s1,0
+    14c2:	ea95                	bnez	a3,14f6 <prints+0x76>
+    14c4:	84b2                	mv	s1,a2
+    14c6:	a00d                	j	14e8 <prints+0x68>
+    14c8:	0785                	addi	a5,a5,1
+    14ca:	b7f1                	j	1496 <prints+0x16>
+    14cc:	8e1d                	sub	a2,a2,a5
+    14ce:	bff1                	j	14aa <prints+0x2a>
+    14d0:	4601                	li	a2,0
+    14d2:	bfe1                	j	14aa <prints+0x2a>
+    14d4:	4582                	lw	a1,0(sp)
+    14d6:	8522                	mv	a0,s0
+    14d8:	c83a                	sw	a4,16(sp)
+    14da:	c632                	sw	a2,12(sp)
+    14dc:	c43e                	sw	a5,8(sp)
+    14de:	3fa9                	jal	1438 <printchar>
+    14e0:	47a2                	lw	a5,8(sp)
+    14e2:	4632                	lw	a2,12(sp)
+    14e4:	4742                	lw	a4,16(sp)
+    14e6:	14fd                	addi	s1,s1,-1
+    14e8:	fe9046e3          	bgtz	s1,14d4 <prints+0x54>
+    14ec:	84b2                	mv	s1,a2
+    14ee:	00065363          	bgez	a2,14f4 <prints+0x74>
+    14f2:	4481                	li	s1,0
+    14f4:	8e05                	sub	a2,a2,s1
+    14f6:	02e7c763          	blt	a5,a4,1524 <prints+0xa4>
+    14fa:	87a6                	mv	a5,s1
+    14fc:	4692                	lw	a3,4(sp)
+    14fe:	40978733          	sub	a4,a5,s1
+    1502:	9736                	add	a4,a4,a3
+    1504:	00070583          	lb	a1,0(a4)
+    1508:	ed95                	bnez	a1,1544 <prints+0xc4>
+    150a:	84b2                	mv	s1,a2
+    150c:	04904463          	bgtz	s1,1554 <prints+0xd4>
+    1510:	00065363          	bgez	a2,1516 <prints+0x96>
+    1514:	4601                	li	a2,0
+    1516:	40f2                	lw	ra,28(sp)
+    1518:	4462                	lw	s0,24(sp)
+    151a:	44d2                	lw	s1,20(sp)
+    151c:	00f60533          	add	a0,a2,a5
+    1520:	6105                	addi	sp,sp,32
+    1522:	8082                	ret
+    1524:	8f1d                	sub	a4,a4,a5
+    1526:	87ba                	mv	a5,a4
+    1528:	03000593          	li	a1,48
+    152c:	8522                	mv	a0,s0
+    152e:	c832                	sw	a2,16(sp)
+    1530:	c63e                	sw	a5,12(sp)
+    1532:	c43a                	sw	a4,8(sp)
+    1534:	3711                	jal	1438 <printchar>
+    1536:	47b2                	lw	a5,12(sp)
+    1538:	4722                	lw	a4,8(sp)
+    153a:	4642                	lw	a2,16(sp)
+    153c:	17fd                	addi	a5,a5,-1
+    153e:	f7ed                	bnez	a5,1528 <prints+0xa8>
+    1540:	94ba                	add	s1,s1,a4
+    1542:	bf65                	j	14fa <prints+0x7a>
+    1544:	8522                	mv	a0,s0
+    1546:	c632                	sw	a2,12(sp)
+    1548:	c43e                	sw	a5,8(sp)
+    154a:	35fd                	jal	1438 <printchar>
+    154c:	47a2                	lw	a5,8(sp)
+    154e:	4632                	lw	a2,12(sp)
+    1550:	0785                	addi	a5,a5,1
+    1552:	b76d                	j	14fc <prints+0x7c>
+    1554:	4582                	lw	a1,0(sp)
+    1556:	8522                	mv	a0,s0
+    1558:	c432                	sw	a2,8(sp)
+    155a:	c23e                	sw	a5,4(sp)
+    155c:	3df1                	jal	1438 <printchar>
+    155e:	14fd                	addi	s1,s1,-1
+    1560:	4622                	lw	a2,8(sp)
+    1562:	4792                	lw	a5,4(sp)
+    1564:	b765                	j	150c <prints+0x8c>
+
+00001566 <printInt>:
+    1566:	7139                	addi	sp,sp,-64
+    1568:	de06                	sw	ra,60(sp)
+    156a:	dc22                	sw	s0,56(sp)
+    156c:	da26                	sw	s1,52(sp)
+    156e:	c23e                	sw	a5,4(sp)
+    1570:	8332                	mv	t1,a2
+    1572:	863a                	mv	a2,a4
+    1574:	ed89                	bnez	a1,158e <printInt+0x28>
+    1576:	4692                	lw	a3,4(sp)
+    1578:	03000793          	li	a5,48
+    157c:	4701                	li	a4,0
+    157e:	086c                	addi	a1,sp,28
+    1580:	86fc                	sh	a5,28(sp)
+    1582:	3dfd                	jal	1480 <prints>
+    1584:	50f2                	lw	ra,60(sp)
+    1586:	5462                	lw	s0,56(sp)
+    1588:	54d2                	lw	s1,52(sp)
+    158a:	6121                	addi	sp,sp,64
+    158c:	8082                	ret
+    158e:	84aa                	mv	s1,a0
+    1590:	8436                	mv	s0,a3
+    1592:	87ae                	mv	a5,a1
+    1594:	ca91                	beqz	a3,15a8 <printInt+0x42>
+    1596:	4729                	li	a4,10
+    1598:	4401                	li	s0,0
+    159a:	00e31763          	bne	t1,a4,15a8 <printInt+0x42>
+    159e:	0005d563          	bgez	a1,15a8 <printInt+0x42>
+    15a2:	40b007b3          	neg	a5,a1
+    15a6:	4405                	li	s0,1
+    15a8:	4686                	lw	a3,64(sp)
+    15aa:	020109a3          	sb	zero,51(sp)
+    15ae:	03310713          	addi	a4,sp,51
+    15b2:	fc668693          	addi	a3,a3,-58
+    15b6:	c436                	sw	a3,8(sp)
+    15b8:	859a                	mv	a1,t1
+    15ba:	853e                	mv	a0,a5
+    15bc:	ca32                	sw	a2,20(sp)
+    15be:	c83a                	sw	a4,16(sp)
+    15c0:	c61a                	sw	t1,12(sp)
+    15c2:	c03e                	sw	a5,0(sp)
+    15c4:	b3dfe0ef          	jal	ra,100 <__umodsi3>
+    15c8:	46a5                	li	a3,9
+    15ca:	4782                	lw	a5,0(sp)
+    15cc:	4332                	lw	t1,12(sp)
+    15ce:	4742                	lw	a4,16(sp)
+    15d0:	4652                	lw	a2,20(sp)
+    15d2:	00a6d463          	bge	a3,a0,15da <printInt+0x74>
+    15d6:	46a2                	lw	a3,8(sp)
+    15d8:	9536                	add	a0,a0,a3
+    15da:	03050513          	addi	a0,a0,48
+    15de:	fff70693          	addi	a3,a4,-1
+    15e2:	fea70fa3          	sb	a0,-1(a4)
+    15e6:	859a                	mv	a1,t1
+    15e8:	853e                	mv	a0,a5
+    15ea:	cc32                	sw	a2,24(sp)
+    15ec:	ca3a                	sw	a4,20(sp)
+    15ee:	c81a                	sw	t1,16(sp)
+    15f0:	c63e                	sw	a5,12(sp)
+    15f2:	c036                	sw	a3,0(sp)
+    15f4:	ae1fe0ef          	jal	ra,d4 <__udivsi3>
+    15f8:	47b2                	lw	a5,12(sp)
+    15fa:	4342                	lw	t1,16(sp)
+    15fc:	4752                	lw	a4,20(sp)
+    15fe:	4662                	lw	a2,24(sp)
+    1600:	0467f963          	bgeu	a5,t1,1652 <printInt+0xec>
+    1604:	cc01                	beqz	s0,161c <printInt+0xb6>
+    1606:	ca29                	beqz	a2,1658 <printInt+0xf2>
+    1608:	4792                	lw	a5,4(sp)
+    160a:	8b89                	andi	a5,a5,2
+    160c:	c7b1                	beqz	a5,1658 <printInt+0xf2>
+    160e:	02d00593          	li	a1,45
+    1612:	8526                	mv	a0,s1
+    1614:	c432                	sw	a2,8(sp)
+    1616:	350d                	jal	1438 <printchar>
+    1618:	4622                	lw	a2,8(sp)
+    161a:	167d                	addi	a2,a2,-1
+    161c:	4792                	lw	a5,4(sp)
+    161e:	8b91                	andi	a5,a5,4
+    1620:	c395                	beqz	a5,1644 <printInt+0xde>
+    1622:	4706                	lw	a4,64(sp)
+    1624:	06100793          	li	a5,97
+    1628:	c432                	sw	a2,8(sp)
+    162a:	03000593          	li	a1,48
+    162e:	8526                	mv	a0,s1
+    1630:	02f71e63          	bne	a4,a5,166c <printInt+0x106>
+    1634:	3511                	jal	1438 <printchar>
+    1636:	07800593          	li	a1,120
+    163a:	8526                	mv	a0,s1
+    163c:	3bf5                	jal	1438 <printchar>
+    163e:	4622                	lw	a2,8(sp)
+    1640:	0409                	addi	s0,s0,2
+    1642:	1679                	addi	a2,a2,-2
+    1644:	4716                	lw	a4,68(sp)
+    1646:	4692                	lw	a3,4(sp)
+    1648:	4582                	lw	a1,0(sp)
+    164a:	8526                	mv	a0,s1
+    164c:	3d15                	jal	1480 <prints>
+    164e:	9522                	add	a0,a0,s0
+    1650:	bf15                	j	1584 <printInt+0x1e>
+    1652:	87aa                	mv	a5,a0
+    1654:	4702                	lw	a4,0(sp)
+    1656:	b78d                	j	15b8 <printInt+0x52>
+    1658:	4682                	lw	a3,0(sp)
+    165a:	02d00793          	li	a5,45
+    165e:	4401                	li	s0,0
+    1660:	fef68fa3          	sb	a5,-1(a3)
+    1664:	ffe70793          	addi	a5,a4,-2
+    1668:	c03e                	sw	a5,0(sp)
+    166a:	bf4d                	j	161c <printInt+0xb6>
+    166c:	33f1                	jal	1438 <printchar>
+    166e:	05800593          	li	a1,88
+    1672:	b7e1                	j	163a <printInt+0xd4>
+
+00001674 <printLongLongInt>:
+    1674:	4501                	li	a0,0
+    1676:	8082                	ret
+
+00001678 <printDouble>:
+    1678:	4501                	li	a0,0
+    167a:	8082                	ret
+
+0000167c <print>:
+    167c:	fd810113          	addi	sp,sp,-40
+    1680:	d022                	sw	s0,32(sp)
+    1682:	ce26                	sw	s1,28(sp)
+    1684:	d206                	sw	ra,36(sp)
+    1686:	c42a                	sw	a0,8(sp)
+    1688:	82ae                	mv	t0,a1
+    168a:	8432                	mv	s0,a2
+    168c:	c602                	sw	zero,12(sp)
+    168e:	4481                	li	s1,0
+    1690:	00028583          	lb	a1,0(t0)
+    1694:	ed89                	bnez	a1,16ae <print+0x32>
+    1696:	47a2                	lw	a5,8(sp)
+    1698:	c781                	beqz	a5,16a0 <print+0x24>
+    169a:	4581                	li	a1,0
+    169c:	853e                	mv	a0,a5
+    169e:	3b69                	jal	1438 <printchar>
+    16a0:	5092                	lw	ra,36(sp)
+    16a2:	5402                	lw	s0,32(sp)
+    16a4:	8526                	mv	a0,s1
+    16a6:	44f2                	lw	s1,28(sp)
+    16a8:	02810113          	addi	sp,sp,40
+    16ac:	8082                	ret
+    16ae:	02500793          	li	a5,37
+    16b2:	00f58863          	beq	a1,a5,16c2 <print+0x46>
+    16b6:	4522                	lw	a0,8(sp)
+    16b8:	c816                	sw	t0,16(sp)
+    16ba:	0485                	addi	s1,s1,1
+    16bc:	3bb5                	jal	1438 <printchar>
+    16be:	42c2                	lw	t0,16(sp)
+    16c0:	a839                	j	16de <print+0x62>
+    16c2:	00128783          	lb	a5,1(t0)
+    16c6:	00128713          	addi	a4,t0,1
+    16ca:	00b79c63          	bne	a5,a1,16e2 <print+0x66>
+    16ce:	4522                	lw	a0,8(sp)
+    16d0:	02500593          	li	a1,37
+    16d4:	c83a                	sw	a4,16(sp)
+    16d6:	338d                	jal	1438 <printchar>
+    16d8:	4742                	lw	a4,16(sp)
+    16da:	0485                	addi	s1,s1,1
+    16dc:	82ba                	mv	t0,a4
+    16de:	0285                	addi	t0,t0,1
+    16e0:	bf45                	j	1690 <print+0x14>
+    16e2:	dbd5                	beqz	a5,1696 <print+0x1a>
+    16e4:	02b00693          	li	a3,43
+    16e8:	04d78963          	beq	a5,a3,173a <print+0xbe>
+    16ec:	00f6c863          	blt	a3,a5,16fc <print+0x80>
+    16f0:	02300693          	li	a3,35
+    16f4:	04d78663          	beq	a5,a3,1740 <print+0xc4>
+    16f8:	4781                	li	a5,0
+    16fa:	a005                	j	171a <print+0x9e>
+    16fc:	02d00693          	li	a3,45
+    1700:	00d78a63          	beq	a5,a3,1714 <print+0x98>
+    1704:	03000693          	li	a3,48
+    1708:	fed798e3          	bne	a5,a3,16f8 <print+0x7c>
+    170c:	00228713          	addi	a4,t0,2
+    1710:	4789                	li	a5,2
+    1712:	a021                	j	171a <print+0x9e>
+    1714:	00228713          	addi	a4,t0,2
+    1718:	4785                	li	a5,1
+    171a:	00070683          	lb	a3,0(a4)
+    171e:	02b00613          	li	a2,43
+    1722:	04c68363          	beq	a3,a2,1768 <print+0xec>
+    1726:	02d64163          	blt	a2,a3,1748 <print+0xcc>
+    172a:	02300613          	li	a2,35
+    172e:	02c68b63          	beq	a3,a2,1764 <print+0xe8>
+    1732:	82ba                	mv	t0,a4
+    1734:	4501                	li	a0,0
+    1736:	46a5                	li	a3,9
+    1738:	a081                	j	1778 <print+0xfc>
+    173a:	00228713          	addi	a4,t0,2
+    173e:	bf6d                	j	16f8 <print+0x7c>
+    1740:	00228713          	addi	a4,t0,2
+    1744:	4791                	li	a5,4
+    1746:	bfd1                	j	171a <print+0x9e>
+    1748:	02d00613          	li	a2,45
+    174c:	00c68963          	beq	a3,a2,175e <print+0xe2>
+    1750:	03000613          	li	a2,48
+    1754:	fcc69fe3          	bne	a3,a2,1732 <print+0xb6>
+    1758:	0027e793          	ori	a5,a5,2
+    175c:	a031                	j	1768 <print+0xec>
+    175e:	0705                	addi	a4,a4,1
+    1760:	4785                	li	a5,1
+    1762:	bfc1                	j	1732 <print+0xb6>
+    1764:	0047e793          	ori	a5,a5,4
+    1768:	0705                	addi	a4,a4,1
+    176a:	b7e1                	j	1732 <print+0xb6>
+    176c:	00251613          	slli	a2,a0,0x2
+    1770:	9532                	add	a0,a0,a2
+    1772:	0506                	slli	a0,a0,0x1
+    1774:	953a                	add	a0,a0,a4
+    1776:	0285                	addi	t0,t0,1
+    1778:	00028603          	lb	a2,0(t0)
+    177c:	fd060713          	addi	a4,a2,-48
+    1780:	0ff77593          	andi	a1,a4,255
+    1784:	feb6f4e3          	bgeu	a3,a1,176c <print+0xf0>
+    1788:	02e00713          	li	a4,46
+    178c:	4699                	li	a3,6
+    178e:	00e61e63          	bne	a2,a4,17aa <print+0x12e>
+    1792:	0285                	addi	t0,t0,1
+    1794:	4681                	li	a3,0
+    1796:	45a5                	li	a1,9
+    1798:	00028603          	lb	a2,0(t0)
+    179c:	fd060613          	addi	a2,a2,-48
+    17a0:	0ff67713          	andi	a4,a2,255
+    17a4:	02e5f563          	bgeu	a1,a4,17ce <print+0x152>
+    17a8:	c636                	sw	a3,12(sp)
+    17aa:	00028703          	lb	a4,0(t0)
+    17ae:	06a00613          	li	a2,106
+    17b2:	0ac70d63          	beq	a4,a2,186c <print+0x1f0>
+    17b6:	02e64363          	blt	a2,a4,17dc <print+0x160>
+    17ba:	04c00613          	li	a2,76
+    17be:	0ac70763          	beq	a4,a2,186c <print+0x1f0>
+    17c2:	06800613          	li	a2,104
+    17c6:	08c70c63          	beq	a4,a2,185e <print+0x1e2>
+    17ca:	4581                	li	a1,0
+    17cc:	a82d                	j	1806 <print+0x18a>
+    17ce:	00269713          	slli	a4,a3,0x2
+    17d2:	96ba                	add	a3,a3,a4
+    17d4:	0686                	slli	a3,a3,0x1
+    17d6:	96b2                	add	a3,a3,a2
+    17d8:	0285                	addi	t0,t0,1
+    17da:	bf7d                	j	1798 <print+0x11c>
+    17dc:	07400613          	li	a2,116
+    17e0:	08c70663          	beq	a4,a2,186c <print+0x1f0>
+    17e4:	07a00613          	li	a2,122
+    17e8:	08c70263          	beq	a4,a2,186c <print+0x1f0>
+    17ec:	06c00613          	li	a2,108
+    17f0:	4581                	li	a1,0
+    17f2:	00c71a63          	bne	a4,a2,1806 <print+0x18a>
+    17f6:	00128603          	lb	a2,1(t0)
+    17fa:	458d                	li	a1,3
+    17fc:	00e61463          	bne	a2,a4,1804 <print+0x188>
+    1800:	0285                	addi	t0,t0,1
+    1802:	4591                	li	a1,4
+    1804:	0285                	addi	t0,t0,1
+    1806:	00028603          	lb	a2,0(t0)
+    180a:	06000393          	li	t2,96
+    180e:	06100713          	li	a4,97
+    1812:	00c3c463          	blt	t2,a2,181a <print+0x19e>
+    1816:	04100713          	li	a4,65
+    181a:	06700393          	li	t2,103
+    181e:	06c3c463          	blt	t2,a2,1886 <print+0x20a>
+    1822:	06500393          	li	t2,101
+    1826:	18765363          	bge	a2,t2,19ac <print+0x330>
+    182a:	04700393          	li	t2,71
+    182e:	04c3c163          	blt	t2,a2,1870 <print+0x1f4>
+    1832:	04500593          	li	a1,69
+    1836:	16b65b63          	bge	a2,a1,19ac <print+0x330>
+    183a:	04300713          	li	a4,67
+    183e:	eae610e3          	bne	a2,a4,16de <print+0x62>
+    1842:	4018                	lw	a4,0(s0)
+    1844:	00440393          	addi	t2,s0,4
+    1848:	ca16                	sw	t0,20(sp)
+    184a:	00e10c23          	sb	a4,24(sp)
+    184e:	c81e                	sw	t2,16(sp)
+    1850:	00010ca3          	sb	zero,25(sp)
+    1854:	4701                	li	a4,0
+    1856:	86be                	mv	a3,a5
+    1858:	862a                	mv	a2,a0
+    185a:	082c                	addi	a1,sp,24
+    185c:	a849                	j	18ee <print+0x272>
+    185e:	00128603          	lb	a2,1(t0)
+    1862:	4581                	li	a1,0
+    1864:	fae611e3          	bne	a2,a4,1806 <print+0x18a>
+    1868:	0289                	addi	t0,t0,2
+    186a:	bf71                	j	1806 <print+0x18a>
+    186c:	0285                	addi	t0,t0,1
+    186e:	bfb1                	j	17ca <print+0x14e>
+    1870:	06300693          	li	a3,99
+    1874:	fcd607e3          	beq	a2,a3,1842 <print+0x1c6>
+    1878:	06c6ce63          	blt	a3,a2,18f4 <print+0x278>
+    187c:	05800693          	li	a3,88
+    1880:	02d60363          	beq	a2,a3,18a6 <print+0x22a>
+    1884:	bda9                	j	16de <print+0x62>
+    1886:	07300693          	li	a3,115
+    188a:	04d60463          	beq	a2,a3,18d2 <print+0x256>
+    188e:	02c6cb63          	blt	a3,a2,18c4 <print+0x248>
+    1892:	06f00693          	li	a3,111
+    1896:	0ed60263          	beq	a2,a3,197a <print+0x2fe>
+    189a:	07000693          	li	a3,112
+    189e:	0047e793          	ori	a5,a5,4
+    18a2:	e2d61ee3          	bne	a2,a3,16de <print+0x62>
+    18a6:	4691                	li	a3,4
+    18a8:	0ad59f63          	bne	a1,a3,1966 <print+0x2ea>
+    18ac:	00840393          	addi	t2,s0,8
+    18b0:	400c                	lw	a1,0(s0)
+    18b2:	4050                	lw	a2,4(s0)
+    18b4:	ca16                	sw	t0,20(sp)
+    18b6:	c23a                	sw	a4,4(sp)
+    18b8:	c03e                	sw	a5,0(sp)
+    18ba:	c81e                	sw	t2,16(sp)
+    18bc:	87aa                	mv	a5,a0
+    18be:	4701                	li	a4,0
+    18c0:	46c1                	li	a3,16
+    18c2:	a0b9                	j	1910 <print+0x294>
+    18c4:	07500693          	li	a3,117
+    18c8:	06d60863          	beq	a2,a3,1938 <print+0x2bc>
+    18cc:	07800693          	li	a3,120
+    18d0:	bf45                	j	1880 <print+0x204>
+    18d2:	4018                	lw	a4,0(s0)
+    18d4:	000026b7          	lui	a3,0x2
+    18d8:	00440393          	addi	t2,s0,4
+    18dc:	a2c68593          	addi	a1,a3,-1492 # 1a2c <printf+0x5e>
+    18e0:	c311                	beqz	a4,18e4 <print+0x268>
+    18e2:	85ba                	mv	a1,a4
+    18e4:	4732                	lw	a4,12(sp)
+    18e6:	ca16                	sw	t0,20(sp)
+    18e8:	c81e                	sw	t2,16(sp)
+    18ea:	86be                	mv	a3,a5
+    18ec:	862a                	mv	a2,a0
+    18ee:	4522                	lw	a0,8(sp)
+    18f0:	3e41                	jal	1480 <prints>
+    18f2:	a00d                	j	1914 <print+0x298>
+    18f4:	4691                	li	a3,4
+    18f6:	02d59463          	bne	a1,a3,191e <print+0x2a2>
+    18fa:	00840393          	addi	t2,s0,8
+    18fe:	400c                	lw	a1,0(s0)
+    1900:	4050                	lw	a2,4(s0)
+    1902:	ca16                	sw	t0,20(sp)
+    1904:	c23a                	sw	a4,4(sp)
+    1906:	c03e                	sw	a5,0(sp)
+    1908:	c81e                	sw	t2,16(sp)
+    190a:	87aa                	mv	a5,a0
+    190c:	4705                	li	a4,1
+    190e:	46a9                	li	a3,10
+    1910:	4522                	lw	a0,8(sp)
+    1912:	338d                	jal	1674 <printLongLongInt>
+    1914:	43c2                	lw	t2,16(sp)
+    1916:	94aa                	add	s1,s1,a0
+    1918:	841e                	mv	s0,t2
+    191a:	42d2                	lw	t0,20(sp)
+    191c:	b3c9                	j	16de <print+0x62>
+    191e:	46b2                	lw	a3,12(sp)
+    1920:	400c                	lw	a1,0(s0)
+    1922:	c816                	sw	t0,16(sp)
+    1924:	c236                	sw	a3,4(sp)
+    1926:	c03a                	sw	a4,0(sp)
+    1928:	0411                	addi	s0,s0,4
+    192a:	872a                	mv	a4,a0
+    192c:	4685                	li	a3,1
+    192e:	4629                	li	a2,10
+    1930:	4522                	lw	a0,8(sp)
+    1932:	3915                	jal	1566 <printInt>
+    1934:	94aa                	add	s1,s1,a0
+    1936:	b361                	j	16be <print+0x42>
+    1938:	4691                	li	a3,4
+    193a:	00d59d63          	bne	a1,a3,1954 <print+0x2d8>
+    193e:	00840393          	addi	t2,s0,8
+    1942:	400c                	lw	a1,0(s0)
+    1944:	4050                	lw	a2,4(s0)
+    1946:	ca16                	sw	t0,20(sp)
+    1948:	c23a                	sw	a4,4(sp)
+    194a:	c03e                	sw	a5,0(sp)
+    194c:	c81e                	sw	t2,16(sp)
+    194e:	87aa                	mv	a5,a0
+    1950:	4701                	li	a4,0
+    1952:	bf75                	j	190e <print+0x292>
+    1954:	46b2                	lw	a3,12(sp)
+    1956:	400c                	lw	a1,0(s0)
+    1958:	c816                	sw	t0,16(sp)
+    195a:	c236                	sw	a3,4(sp)
+    195c:	c03a                	sw	a4,0(sp)
+    195e:	0411                	addi	s0,s0,4
+    1960:	872a                	mv	a4,a0
+    1962:	4681                	li	a3,0
+    1964:	b7e9                	j	192e <print+0x2b2>
+    1966:	46b2                	lw	a3,12(sp)
+    1968:	c816                	sw	t0,16(sp)
+    196a:	400c                	lw	a1,0(s0)
+    196c:	4641                	li	a2,16
+    196e:	c236                	sw	a3,4(sp)
+    1970:	c03a                	sw	a4,0(sp)
+    1972:	0411                	addi	s0,s0,4
+    1974:	872a                	mv	a4,a0
+    1976:	4681                	li	a3,0
+    1978:	bf65                	j	1930 <print+0x2b4>
+    197a:	4691                	li	a3,4
+    197c:	00d59e63          	bne	a1,a3,1998 <print+0x31c>
+    1980:	00840393          	addi	t2,s0,8
+    1984:	400c                	lw	a1,0(s0)
+    1986:	4050                	lw	a2,4(s0)
+    1988:	ca16                	sw	t0,20(sp)
+    198a:	c23a                	sw	a4,4(sp)
+    198c:	c03e                	sw	a5,0(sp)
+    198e:	c81e                	sw	t2,16(sp)
+    1990:	87aa                	mv	a5,a0
+    1992:	4701                	li	a4,0
+    1994:	46a1                	li	a3,8
+    1996:	bfad                	j	1910 <print+0x294>
+    1998:	46b2                	lw	a3,12(sp)
+    199a:	400c                	lw	a1,0(s0)
+    199c:	c816                	sw	t0,16(sp)
+    199e:	c236                	sw	a3,4(sp)
+    19a0:	c03a                	sw	a4,0(sp)
+    19a2:	0411                	addi	s0,s0,4
+    19a4:	872a                	mv	a4,a0
+    19a6:	4681                	li	a3,0
+    19a8:	4621                	li	a2,8
+    19aa:	b759                	j	1930 <print+0x2b4>
+    19ac:	400c                	lw	a1,0(s0)
+    19ae:	00840613          	addi	a2,s0,8
+    19b2:	4040                	lw	s0,4(s0)
+    19b4:	c23a                	sw	a4,4(sp)
+    19b6:	872a                	mv	a4,a0
+    19b8:	4522                	lw	a0,8(sp)
+    19ba:	c832                	sw	a2,16(sp)
+    19bc:	c03e                	sw	a5,0(sp)
+    19be:	8622                	mv	a2,s0
+    19c0:	87b6                	mv	a5,a3
+    19c2:	46a9                	li	a3,10
+    19c4:	ca16                	sw	t0,20(sp)
+    19c6:	394d                	jal	1678 <printDouble>
+    19c8:	94aa                	add	s1,s1,a0
+    19ca:	4442                	lw	s0,16(sp)
+    19cc:	b7b9                	j	191a <print+0x29e>
+
+000019ce <printf>:
+    19ce:	fdc10113          	addi	sp,sp,-36
+    19d2:	c82e                	sw	a1,16(sp)
+    19d4:	ca32                	sw	a2,20(sp)
+    19d6:	85aa                	mv	a1,a0
+    19d8:	0810                	addi	a2,sp,16
+    19da:	4501                	li	a0,0
+    19dc:	c606                	sw	ra,12(sp)
+    19de:	cc36                	sw	a3,24(sp)
+    19e0:	ce3a                	sw	a4,28(sp)
+    19e2:	d03e                	sw	a5,32(sp)
+    19e4:	c032                	sw	a2,0(sp)
+    19e6:	3959                	jal	167c <print>
+    19e8:	40b2                	lw	ra,12(sp)
+    19ea:	02410113          	addi	sp,sp,36
+    19ee:	8082                	ret
+    19f0:	74737953          	0x74737953
+    19f4:	6d65                	lui	s10,0x19
+    19f6:	3a6b6c43          	fmadd.d	fs8,fs6,ft6,ft7,unknown
+    19fa:	6425                	lui	s0,0x9
+    19fc:	0a0d                	addi	s4,s4,3
+    19fe:	0000                	unimp
+    1a00:	70696843          	fmadd.s	fa6,fs2,ft6,fa4,unknown
+    1a04:	4449                	li	s0,18
+    1a06:	253a                	lhu	a4,10(a0)
+    1a08:	3830                	lbu	a2,19(s0)
+    1a0a:	0d78                	addi	a4,sp,668
+    1a0c:	000a                	c.slli	zero,0x2
+    1a0e:	0000                	unimp
+    1a10:	2552                	lhu	a2,12(a0)
+    1a12:	2064                	lbu	s1,6(s0)
+    1a14:	20642547          	fmsub.s	fa0,fs0,ft6,ft4,rdn
+    1a18:	2542                	lhu	s0,12(a0)
+    1a1a:	2064                	lbu	s1,6(s0)
+    1a1c:	6162                	flw	ft2,24(sp)
+    1a1e:	64256573          	csrrsi	a0,0x642,10
+    1a22:	2520                	lbu	s0,10(a0)
+    1a24:	2064                	lbu	s1,6(s0)
+    1a26:	6425                	lui	s0,0x9
+    1a28:	0a0d                	addi	s4,s4,3
+    1a2a:	0000                	unimp
+    1a2c:	6e28                	flw	fa0,88(a2)
+    1a2e:	6c75                	lui	s8,0x1d
+    1a30:	296c                	lbu	a1,22(a0)
+	...
